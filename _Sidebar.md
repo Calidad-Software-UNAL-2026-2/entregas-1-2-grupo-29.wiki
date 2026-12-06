@@ -34,7 +34,10 @@
 - Paso 2: [[E2-02a-Calidad-En-Uso]]
 - Paso 3:
   - [[E2-03a-Molde-KPI-Proceso]]
-  - _(agregar aquí cada proceso: E2-03b-KPI-Nombre, E2-03c-KPI-Nombre, ...)_
+  - [[E2-03a-Molde-KPI-Proceso-Critico]]
+  - [[E2-03b-KPI-Aseguramiento-Calidad]]
+  - [[E2-03c-KPI-Gestion-Riesgos]]
+  - [[E2-03d-KPI-Implementacion-Integracion]]
 - Paso 4: [[E2-04a-Ciclo-PDCA]]
 - Paso 5: [[E2-05a-Practicas-Mejora-Continua]]
 - Paso 6: [[08a-PMP]] (actualizar sobre la misma página)
