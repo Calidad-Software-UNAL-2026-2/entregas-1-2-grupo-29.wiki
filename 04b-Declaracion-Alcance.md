@@ -4,21 +4,48 @@
 
 | Objetivo | Descripción |
 | -------- | ----------- |
-|          |             |
+| Reducir la dependencia del almacenamiento físico | Disminuir el espacio utilizado para almacenar documentos físicos y los costos asociados a su administración y conservación. |
+| Mejorar la eficiencia en la gestión documental | Reducir el tiempo necesario para buscar, consultar y recuperar documentos mediante herramientas digitales. |
+| Centralizar la información documental | Disponer de una plataforma digital que permita almacenar, organizar y clasificar los documentos en un único sistema. |
+| Facilitar el acceso y la administración de documentos | Permitir que los empleados consulten y gestionen documentos de acuerdo con sus permisos, mientras el administrador controla usuarios, categorías y accesos. |
+| Garantizar la seguridad y trazabilidad | Proteger la información mediante controles de acceso y registros de auditoría que permitan consultar las operaciones realizadas. |
+| Mejorar la disponibilidad y recuperación de la información | Incorporar mecanismos de copias de seguridad y recuperación para reducir el riesgo de pérdida de documentos. |
 
 ## 2. Restricciones del proyecto
 
 | Tipo | Restricción |
 | ---- | ----------- |
-|      |             |
-
+| Tiempo | El proyecto debe desarrollarse dentro del periodo establecido de seis meses. |
+| Recursos humanos | El desarrollo estará limitado a los integrantes del equipo de trabajo y a la disponibilidad de tiempo de cada uno. |
+| Recursos tecnológicos | Se utilizarán las herramientas, equipos y entornos tecnológicos disponibles para el equipo. |
+| Alcance | El desarrollo debe limitarse a las funcionalidades y requisitos establecidos en la línea base aprobada del proyecto. |
+| Integraciones | La integración con servicios externos, como el motor OCR y el sistema gestor de bases de datos SQL, estará condicionada por la disponibilidad y las características de dichos servicios. |
+| Seguridad | La plataforma debe cumplir los requisitos de seguridad, autenticación y control de acceso definidos para proteger la información documental. |
+| Presupuesto | Los costos del proyecto estarán condicionados por los recursos disponibles y las herramientas seleccionadas por el equipo. |
 ## 3. Qué entra en el alcance
 
--
+- Desarrollo de una plataforma digital para la gestión y administración de documentos.
+- Carga y digitalización de documentos en el sistema.
+- Organización y clasificación de documentos mediante categorías y metadatos.
+- Búsqueda, consulta y recuperación de documentos.
+- Integración con un servicio o motor OCR para reconocer texto en documentos digitalizados.
+- Gestión de usuarios y administración de permisos de acceso.
+- Registro de auditoría de las operaciones realizadas sobre los documentos.
+- Generación de reportes para el administrador del sistema.
+- Integración con un sistema gestor de bases de datos SQL para almacenar documentos, metadatos, usuarios, permisos y registros.
+- Implementación de mecanismos de copias de seguridad y recuperación de documentos, como funcionalidad adicional definida por el equipo.
+- Aplicación de requisitos no funcionales relacionados con seguridad, rendimiento, disponibilidad, usabilidad y accesibilidad.
 
 ## 4. Qué NO entra en el alcance
 
--
+- Desarrollo de un motor OCR propio; se utilizará un servicio o herramienta externa para el reconocimiento de texto.
+- Desarrollo de un sistema gestor de bases de datos propio.
+- Fabricación, adquisición o instalación de equipos físicos de digitalización.
+- Migración masiva de archivos históricos de organizaciones reales.
+- Integración con servicios o plataformas externas que no estén contemplados en los requisitos aprobados.
+- Desarrollo de aplicaciones móviles independientes, si no están contempladas en los requisitos del proyecto.
+- Prestación de servicios permanentes de soporte, mantenimiento y operación después de la entrega académica.
+- Implementación de funcionalidades adicionales que no estén justificadas por las necesidades identificadas y que no sean aprobadas mediante el proceso de control de cambios.
 
 > Los criterios de aceptación y las exclusiones no se redactan como
 > secciones separadas: quedan cubiertos implícitamente por los
@@ -30,7 +57,8 @@ _Herramienta libre (diagrams.net, PowerPoint, Excel, a mano, etc.).
 Arrastra la imagen/captura directamente a este editor — GitHub la sube
 y genera el enlace automáticamente._
 
-<!-- Arrastra aquí la imagen del EDT -->
+<img width="2157" height="474" alt="Declaracion-alcance" src="https://github.com/user-attachments/assets/c2cbde1a-90bc-4513-b310-fba6b0a56501" />
+
 
 ## 6. Índice de entregables del proyecto
 
