@@ -34,7 +34,6 @@
 - Paso 2: [[E2-02a-Calidad-En-Uso]]
 - Paso 3:
   - [[E2-03a-Molde-KPI-Proceso]]
-  - [[E2-03a-Molde-KPI-Proceso-Critico]]
   - [[E2-03b-KPI-Aseguramiento-Calidad]]
   - [[E2-03c-KPI-Gestion-Riesgos]]
   - [[E2-03d-KPI-Implementacion-Integracion]]
