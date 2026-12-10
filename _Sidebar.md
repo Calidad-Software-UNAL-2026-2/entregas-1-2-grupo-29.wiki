@@ -34,9 +34,9 @@
 - Paso 2: [[E2-02a-Calidad-En-Uso]]
 - Paso 3:
   - [[E2-03a-Molde-KPI-Proceso]]
-  - [[E2-03b-KPI-Aseguramiento-Calidad]]
-  - [[E2-03c-KPI-Gestion-Riesgos]]
-  - [[E2-03d-KPI-Implementacion-Integracion]]
+  - [[E2-03b-KPI-Diseno-Arquitectura]]
+  - [[E2-03c-KPI-Implementacion]]
+  - [[E2-03d-KPI-Testing]]
 - Paso 4: [[E2-04a-Ciclo-PDCA]]
 - Paso 5: [[E2-05a-Practicas-Mejora-Continua]]
 - Paso 6: [[08a-PMP]] (actualizar sobre la misma página)
