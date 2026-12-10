@@ -20,7 +20,7 @@
 - Paso 7:
   - [[07a-Aplicacion-Normativa]]
   - [[07b-Molde-Caracterizacion-Proceso]]
-  - [[07c-Proceso-Diseno-Arquitectura]]
+  - [[07c-Proceso-Diseño-Arquitectura]]
   - [[07d-Proceso-Implementacion]]
   - [[07e-Proceso-Testing]]
 - Paso 8:
