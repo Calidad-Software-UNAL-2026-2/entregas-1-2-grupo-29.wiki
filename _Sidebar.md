@@ -34,7 +34,7 @@
 - Paso 2: [[E2-02a-Calidad-En-Uso]]
 - Paso 3:
   - [[E2-03a-Molde-KPI-Proceso]]
-  - [[E2-03b-KPI-Diseno-Arquitectura]]
+  - [[E2-03b-KPI-Diseño-Arquitectura]]
   - [[E2-03c-KPI-Implementacion]]
   - [[E2-03d-KPI-Testing]]
 - Paso 4: [[E2-04a-Ciclo-PDCA]]
