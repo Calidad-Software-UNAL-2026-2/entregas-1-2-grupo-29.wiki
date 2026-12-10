@@ -15,7 +15,9 @@
 ## 1. Planificar
 
 ### 1.1 Diagrama de Ishikawa
-_(Elabore el diagrama con una herramienta libre e incrústelo aquí arrastrando la imagen al editor. Como mínimo con las categorías personas, proceso y herramientas, más las que el equipo considere; explique cada causa en la tabla.)_
+
+<img width="2728" height="2080" alt="ishikawa_baja_tasa_integracion" src="https://github.com/user-attachments/assets/cd37a3cc-06c8-458d-8df0-c53c9d5962c9" />
+
 
 | Categoría | Causa | Explicación |
 |---|---|---|
