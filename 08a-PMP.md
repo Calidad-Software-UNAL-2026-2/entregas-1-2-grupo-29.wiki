@@ -95,7 +95,7 @@ Requisitos con historias de usuario y criterios de aceptación (BABOK v3); estim
 
 ### 4.5 Plan de aceptación del producto
 
-La aceptación se hace por hito, con un criterio verificable para cada uno (ver la tabla de hitos de la cláusula 5.2): aprobación de la línea base en `H1`; paquete técnico en `H2`; pruebas funcionales y de control de acceso sin defectos críticos en `H3`; extracción OCR operativa y consultas en menos de 2 s en `H4`; trazabilidad completa y restauración verificada de al menos el 99 % en `H5`; y cumplimiento de `RNF-01` a `RNF-09` con acta de entrega final en `H6`. Los criterios se formalizan en el contrato.
+La aceptación se hace por hito, con un criterio verificable para cada uno (ver la tabla de hitos de la cláusula 5.2): aprobación de la línea base en `H1`; paquete técnico en `H2`; pruebas funcionales y de control de acceso sin defectos críticos en `H3`; extracción OCR operativa y consultas en menos de 2 s en `H4`; trazabilidad completa y restauración verificada de al menos el 99 % en `H5`; y cumplimiento de `RNF-01` a `RNF-09` con acta de entrega final en `H6`. Los criterios se formalizan en el contrato. Desde la versión 2.0, la aceptación final de `H6` también se apoya en las medidas de calidad en uso (completitud de tareas, tiempo de tarea, SUS mínimo de 80 y cero incidentes críticos de seguridad en los escenarios de riesgo), medidas con usuarios piloto en los escenarios `ESC-01` a `ESC-03`.
 
 * **Detalle:** `[[08b-Contrato]]` (cláusulas tercera y quinta).
 
