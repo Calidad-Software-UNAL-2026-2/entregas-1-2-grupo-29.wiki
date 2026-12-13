@@ -1,4 +1,6 @@
-# Paso 8.3 — Contrato 
+# Paso 8.3 — Contrato
+
+> **Nota académica.** Los datos de EL CLIENTE (razón social, NIT y representantes) son ficticios y se usan solo para este ejercicio de licitación. El contrato se alinea con el PMP (`[[08a-PMP]]`): los plazos, valores, riesgos y umbrales de calidad son los mismos que se declaran allí.
 
 ## CONTRATO DE PRESTACIÓN DE SERVICIOS DE DESARROLLO DE SOFTWARE N.º 029-2026
 **PROYECTO: PLATAFORMA DE ARCHIVO DIGITAL "PAPERLESS"**
