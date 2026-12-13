@@ -6,8 +6,8 @@
 
 | Versión | Fecha | Secciones que cambiaron | Por qué |
 |---|---|---|---|
-| 1.0 | _(fecha de cierre de la Entrega 1)_ | Versión inicial | Entrega 1 |
-| 2.0 | | | |
+| 1.0 | _(fecha del último commit de la Entrega 1 en la wiki)_ | Versión inicial: las nueve cláusulas de la norma. | Entrega 1: plan de gestión del proyecto. |
+| 2.0 | _(fecha del commit de esta actualización)_ | Cláusulas 4.2 (mejora de procesos), 4.5 (aceptación), 6.5 y 8.6 (calidad), 8.4 (configuración), 8.7 (medición), 8.8 (revisiones), 8.9 (verificación y validación) y la tabla de brechas. | Entrega 2: se incorpora el plan de calidad (medidas de producto y de calidad en uso, indicadores de los tres procesos críticos, ciclo de mejora simulado y prácticas de mejora continua). |
 
 ---
 
