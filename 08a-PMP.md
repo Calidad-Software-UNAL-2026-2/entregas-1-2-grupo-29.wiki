@@ -202,7 +202,7 @@ La gestión de riesgos es continua: identificación, análisis (probabilidad × 
 
 ### 8.4 Gestión de la configuración
 
-El control de versiones de código, documentación y líneas base se hace en Git y GitHub, con identificadores únicos (`[MOD-XX]`, `[RF-XX]`, `[RNF-XX]`, `[RSG-XX]`, `[ACT-XX]`) y revisión por pull request. Cualquier modificación a las líneas base de requisitos, alcance o cronograma requiere evaluación de impacto y aprobación del equipo.
+El control de versiones de código, documentación y líneas base se hace en Git y GitHub, con identificadores únicos (`[MOD-XX]`, `[RF-XX]`, `[RNF-XX]`, `[RSG-XX]`, `[ACT-XX]`) y revisión por pull request. Cualquier modificación a las líneas base de requisitos, alcance o cronograma requiere evaluación de impacto y aprobación del equipo. Desde la versión 2.0, los contratos de interfaz (esquema OpenAPI/JSON, modelo SQL y matriz de roles) se versionan en `/docs/contracts/`, se congelan al menos 48 horas antes de ensamblar módulos y cualquier cambio posterior exige revisión entre su autor y el equipo que lo consume; cada Pull Request usa una plantilla con lista de verificación de contratos y migraciones.
 
 ### 8.5 Gestión de la información
 
