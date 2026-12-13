@@ -63,7 +63,7 @@ El plazo total de ejecución del contrato será de **seis (6) meses calendario (
 ### CLÁUSULA QUINTA — ACUERDOS DE NIVEL DE SERVICIO Y GARANTÍAS DE CALIDAD (RNF)
 **EL PROVEEDOR** garantiza que el software entregado cumplirá cuantitativamente los siguientes umbrales de calidad verificados durante el Hito `H6` (bajo procesos ISO/IEC/IEEE 12207 `6.4.9` y `6.4.11`):
 1. **Rendimiento (`RNF-07`):** Tiempo de respuesta inferior a **2,0 segundos** en operaciones de búsqueda y consulta bajo carga concurrente normal.
-2. **Disponibilidad y Confiabilidad (`RNF-06`):** Disponibilidad operativa mínima del **99,9%** y Tiempo Medio Entre Fallos (**MTBF ≥ 1.000 horas**).
+2. **Disponibilidad y Confiabilidad (`RNF-08`):** Disponibilidad operativa mínima del **99,9%** y Tiempo Medio Entre Fallos (**MTBF ≥ 1.000 horas**).
 3. **Integridad y Recuperación (`RNF-09`):** Capacidad de restauración íntegra de al menos el **99%** de los documentos, metadatos y registros de auditoría a partir de las copias de seguridad programadas (`[MOD-06]`).
 4. **Usabilidad y Accesibilidad (`RNF-03`, `RNF-04`):** Puntuación mínima de **80 puntos** en la escala estándar de usabilidad **SUS** y conformidad con pautas **WCAG 2.1 nivel AA**.
 5. **Garantía técnica post-entrega:** **EL PROVEEDOR** otorgará una garantía de **tres (3) meses** contados a partir del Hito `H6` para corregir sin costo adicional cualquier defecto de código imputable al desarrollo original, excluyendo fallos originados por modificaciones de terceros o caídas del servicio OCR externo.
