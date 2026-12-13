@@ -106,6 +106,19 @@ Para que **EL PROVEEDOR** pueda cumplir los plazos, **EL CLIENTE** se obliga a: 
 2. **EL CLIENTE** dispondrá de cinco (5) días hábiles para aceptar el entregable o presentar observaciones por escrito. Pasado ese plazo sin pronunciamiento, el entregable se entiende aceptado.
 3. Las observaciones se clasifican por severidad: **crítica** (impide usar una función esencial o expone datos), **mayor** (afecta una función con alternativa) y **menor** (cosmética o de bajo impacto). Un entregable con defectos críticos no se acepta; con defectos mayores o menores se acepta con compromiso de corrección, sin afectar el pago del hito salvo lo previsto en la Cláusula Sexta.
 
+---
+
+### CLÁUSULA DÉCIMA SEGUNDA — NIVELES DE SERVICIO DURANTE LA GARANTÍA
+Durante los tres (3) meses de garantía de la Cláusula Quinta, las partes acuerdan los siguientes tiempos, medidos desde el reporte del incidente por parte de **EL CLIENTE**:
+
+| Severidad | Restablecimiento del servicio | Corrección definitiva |
+|---|---|---|
+| Crítica | Hasta **1 hora** | Hasta **24 horas** |
+| Mayor | Hasta 1 día hábil | Hasta 5 días hábiles |
+| Menor | No aplica | Hasta 10 días hábiles |
+
+La disponibilidad del 99,9 % se mide mensualmente, excluyendo las ventanas de mantenimiento programado notificadas con 48 horas de antelación. El restablecimiento en una hora es coherente con el MTBF de 1.000 horas: con un tiempo medio de restauración de 1 hora, la disponibilidad esperada es 1.000 / (1.000 + 1) ≈ 99,9 %. Con 24 horas de restauración sería de solo ≈ 97,7 %, por lo que la corrección en 24 horas aplica a la solución definitiva del defecto y no a la restauración del servicio.
+
 
 ---
 
