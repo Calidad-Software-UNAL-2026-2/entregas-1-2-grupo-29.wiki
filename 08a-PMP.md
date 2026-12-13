@@ -1,132 +1,249 @@
-# Paso 8.2 — Plan de Gestión del Proyecto (PMP)
+# Paso 8.2 — Plan de Gestión del Proyecto (PMP) — Paperless
 
-## 1. Visión general del proyecto (ISO/IEC/IEEE 16326:2009 — Cláusula 6.1)
+> **Estructura.** Este PMP sigue las nueve cláusulas del plan de gestión definidas en la sección 5 de la **ISO/IEC/IEEE 16326:2009** (1 Visión general, 2 Referencias, 3 Definiciones, 4 Contexto del proyecto, 5 Planificación, 6 Evaluación y control, 7 Entrega del producto, 8 Planes de procesos de apoyo, 9 Planes adicionales). Cada cláusula sintetiza lo desarrollado en los Pasos 1 a 7 y enlaza al detalle solo como referencia. Las brechas respecto a la norma se declaran en la sección final.
 
-### 1.1 Propósito, alcance y objetivos del proyecto
-El proyecto **Plataforma de Archivo Digital Paperless** tiene como propósito diseñar, construir y validar una solución web centralizada que permita a una organización digitalizar, clasificar, consultar y resguardar su acervo documental, reduciendo la dependencia del almacenamiento físico y optimizando los tiempos de acceso a la información. Como decisión estratégica del equipo para fortalecer la continuidad operativa, el alcance original fue extendido mediante la incorporación de un módulo de **copias de seguridad periódicas y restauración verificada**, asegurando la recuperación íntegra de al menos el 99% de los documentos y metadatos ante fallos técnicos o eliminaciones accidentales.
+## Historial de revisiones del PMP
 
-Los objetivos operativos del proyecto se orientan a reducir en un 70% los tiempos de búsqueda documental, incrementar en un 50% la satisfacción de los usuarios finales, garantizar tiempos de respuesta inferiores a 2 segundos en cargas y búsquedas bajo condiciones normales, asegurar una disponibilidad del 99,9% (con un MTBF mínimo de 1.000 horas) y alcanzar una puntuación mínima de 75 puntos (meta objetivo de 80 puntos) en la escala de usabilidad SUS. El alcance técnico abarca seis módulos funcionales ([MOD-01] a [MOD-06]): gestión de usuarios y permisos, digitalización y carga con integración OCR, clasificación y metadatos, búsqueda avanzada, auditoría y reportes administrativos, y copias de seguridad/recuperación, excluyendo el desarrollo de motores OCR o gestores SQL propios, la adquisición de hardware de escaneo y el soporte operativo posterior a la entrega académica.
-
-* **Referencias de profundización:** `[[01-Extension-Modelo-Verbal]]`, `[[02b-Actores]]`, `[[02c-Necesidades-Negocio]]`, `[[02d-Necesidades-Interesados]]` y `[[04b-Declaracion-Alcance]]`.
-
-### 1.2 Supuestos y restricciones
-La planificación de **Paperless** parte de la restricción temporal fija de **seis meses (24 semanas / 120 días hábiles)**, iniciando en diciembre de 2026 y finalizando en junio de 2027, bajo la ejecución de un equipo académico de tres integrantes. Se asume el uso de frameworks web modernos, un sistema gestor de bases de datos SQL y un servicio externo de reconocimiento óptico de caracteres (OCR) mediante contratos de interfaz desacoplados, condicionando la integración a la disponibilidad y estabilidad de dichos servicios externos. Asimismo, toda incorporación o ajuste funcional queda restringida a la línea base de requisitos aprobada y sujeta a control de cambios.
-
-* **Referencias de profundización:** `[[02e-Requisitos-Interfaz]]` y `[[04b-Declaracion-Alcance]]` (sección 2).
-
-### 1.3 Entregables del proyecto
-El producto final es la **Plataforma de Archivo Digital Paperless** desplegada y validada, acompañada de sus artefactos de ingeniería y gestión estructurados en la Estructura de Desglose del Trabajo (EDT/WBS): la línea base de especificación de requisitos (24 requisitos funcionales y 9 no funcionales), la vista arquitectónica y modelo relacional SQL, tres incrementos funcionales verificables de software, los informes de pruebas funcionales y no funcionales, los manuales técnicos y de usuario, y la documentación de gestión del proyecto consolidada en GitHub.
-
-* **Referencias de profundización:** `[[04b-Declaracion-Alcance]]` (EDT/WBS), vista *"Registro de Requisitos"* y *Milestones* `H1` a `H6` en GitHub.
-
-### 1.4 Evolución del Plan de Gestión del Proyecto (PMP)
-Este PMP constituye la línea base inicial de planificación correspondiente a la Entrega 1. Dado el enfoque iterativo e incremental del proyecto, el plan será revisado y actualizado formalmente al cierre de cada hito mensual (`H1` a `H6`) o ante la materialización de riesgos críticos o solicitudes de cambio aprobadas, manteniendo el control de versiones en el repositorio de GitHub.
-
-* **Referencias de profundización:** `[[03a-Mapa-Procesos-Caracterizacion]]` (Proceso de Gestión de Configuración) y historial de revisiones de la Wiki.
+| Versión | Fecha | Secciones que cambiaron | Por qué |
+|---|---|---|---|
+| 1.0 | _(fecha de cierre de la Entrega 1)_ | Versión inicial | Entrega 1 |
+| 2.0 | | | |
 
 ---
 
-## 2. Referencias normativas y glosario (ISO/IEC/IEEE 16326:2009 — Cláusula 6.2)
+## 1. Visión general del proyecto (16326 — Cláusula 1)
 
-El marco normativo y metodológico que rige la gestión e ingeniería de **Paperless** se fundamenta en:
-* **ISO/IEC/IEEE 12207:2017:** Procesos del ciclo de vida del software empleados para la definición de requisitos (`6.4.2`), planificación del proyecto (`6.3.1`), definición de arquitectura y diseño (`6.4.3`, `6.4.4`), implementación (`6.4.5`), verificación (`6.4.9`), validación (`6.4.11`) y gestión de riesgos.
-* **CMMI for Development (v1.3):** Prácticas específicas y genéricas (nivel de capacidad institucionalizado administrado `GG 2`) aplicadas en planificación (`PP`), solución técnica (`TS`), integración del producto (`PI`), verificación (`VER`) y validación (`VAL`).
-* **ISO/IEC/IEEE 16326:2009:** Estándar de referencia para la estructuración integral de este Plan de Gestión del Proyecto.
-* **BABOK v3:** Guía utilizada para estructurar las necesidades del negocio y de los interesados en la elicitación inicial.
+### 1.1 Resumen del proyecto
 
-* **Referencias de profundización:** `[[02a-Tailoring-Normativo-Requisitos]]`, `[[04a-Tailoring-Normativo-Planificacion-Proyecto]]`, `[[07a-Aplicacion-Normativa]]` y páginas `07c` a `07e`.
+**Propósito.** El proyecto **Plataforma de Archivo Digital Paperless** diseña, construye y valida una solución web centralizada que permite a una organización digitalizar, clasificar, consultar y resguardar su acervo documental, reduciendo la dependencia del almacenamiento físico y los tiempos de acceso a la información. Es un dominio con exigencias de conservación documental prolongada y de trazabilidad, como el financiero y la administración pública.
 
----
+**Objetivos.** Reducir en un 70 % el tiempo de búsqueda de documentos, aumentar en un 50 % la satisfacción de los usuarios, responder en menos de 2 s en búsquedas y cargas bajo carga normal, alcanzar una disponibilidad del 99,9 % con un MTBF de al menos 1.000 h, y obtener al menos 80 puntos en la escala de usabilidad SUS.
 
-## 3. Organización del proyecto (ISO/IEC/IEEE 16326:2009 — Cláusula 6.3)
+**Extensión decidida por el equipo.** El alcance original se extendió con un módulo de **copias de seguridad periódicas y restauración verificada**, con el requisito de recuperar íntegramente al menos el 99 % de los documentos y metadatos de una prueba de restauración (ver `[[01-Extension-Modelo-Verbal]]`).
 
-### 3.1 Estructura organizacional, roles y responsabilidades
-El equipo de desarrollo está conformado por **tres integrantes**, quienes asumen de manera distribuida y rotativa los roles de liderazgo técnico, arquitectura, desarrollo de incrementos, aseguramiento de calidad (QA), gestión de riesgos y administración de configuración en GitHub. Para garantizar rigor metodológico, cada integrante lideró de forma independiente un ejercicio completo de *tailoring* normativo (Paso 5 en riesgos, Paso 6 en estimación/cronograma y los tres procesos críticos del Paso 7 en diseño, implementación y testing). En el dominio operativo del sistema, se identifican siete actores clave: el empleado/usuario del sistema, el administrador del sistema, el gerente de Recursos Humanos, el gerente de TI, el director de la organización, el responsable de copias de seguridad y el personal autorizado para auditoría.
+**Alcance.** Seis módulos funcionales (`[MOD-01]` a `[MOD-06]`): gestión de usuarios y permisos, digitalización y carga, clasificación y metadatos con integración OCR, búsqueda avanzada, auditoría y reportes, y copias de seguridad y recuperación. Quedan fuera: el desarrollo de un motor OCR o de un gestor SQL propios, el hardware de escaneo, la migración masiva de archivos históricos y el soporte posterior a la entrega académica.
 
-* **Referencias de profundización:** `[[02b-Actores]]`, `[[05a-Introduccion-Gestion-Riesgos]]`, `[[06a-Estimacion-Esfuerzos]]` y campo `Assignees` en GitHub Issues.
+**Supuestos y restricciones.** Duración fija de seis meses (24 semanas, 120 días hábiles), del 4 de diciembre de 2026 al 4 de junio de 2027. Se asume el uso de un framework web moderno, un gestor SQL y un servicio OCR externo mediante interfaces desacopladas, por lo que la integración depende de la disponibilidad de esos servicios. Todo cambio de alcance se limita a la línea base de requisitos y pasa por control de cambios.
 
-### 3.2 Interfaces organizacionales y técnicas
-A nivel organizacional, el equipo interactúa con el docente y el monitor del curso (quienes actúan como patrocinadores y representantes de los interesados para validación de entregables y resolución de dudas de alcance), utilizando GitHub (Wiki, Issues, Projects y Actions) como entorno único de coordinación. A nivel técnico, el sistema establece interfaces formales con cinco componentes o servicios externos: el motor OCR para extracción de texto, el gestor de bases de datos SQL, el servicio de autenticación institucional (con soporte MFA), el servicio de copias de seguridad y el repositorio de almacenamiento digital.
+**Entregables.** La plataforma desplegada y validada, la línea base de requisitos (24 requisitos funcionales y 9 no funcionales a la fecha de la versión 1.0), la arquitectura y el modelo relacional SQL, tres incrementos funcionales verificables, los informes de pruebas funcionales y no funcionales, los manuales técnico y de usuario, y la documentación de gestión en GitHub.
 
-* **Referencias de profundización:** `[[02e-Requisitos-Interfaz]]` y `[[07c-Proceso-Diseno-Arquitectura]]`.
+**Resumen de cronograma y presupuesto.** Seis hitos mensuales (`H1` a `H6`) y un presupuesto base de **$15.857.600 COP**, más una reserva de gestión de $792.880 COP (ver cláusulas 5.2 y 6.4).
 
----
+* **Detalle:** `[[01-Extension-Modelo-Verbal]]`, `[[02b-Actores]]`, `[[02c-Necesidades-Negocio]]`, `[[02d-Necesidades-Interesados]]` y `[[04b-Declaracion-Alcance]]`.
 
-## 4. Procesos técnicos y de gestión (ISO/IEC/IEEE 16326:2009 — Cláusula 6.4)
+### 1.2 Evolución del plan
 
-### 4.1 Modelo de ciclo de vida del proyecto
-Para **Paperless** se adoptó un **modelo de ciclo de vida iterativo e incremental con enfoque ágil**, ejecutado a lo largo de seis meses mediante tres incrementos funcionales principales precedidos por fases de planificación/requisitos y arquitectura/diseño, y cerrados por una fase de verificación integral. Dentro de cada iteración, los procesos técnicos clave siguen una secuencia lógica única: **Requisitos → Diseño → Implementación → Testing**, donde los resultados de las pruebas retroalimentan el inicio del siguiente ciclo. Esta estructura fue automatizada mediante el workflow `mapa-procesos-flujo-unico.yml` en GitHub Actions.
-
-* **Referencias de profundización:** `[[03a-Mapa-Procesos-Caracterizacion]]`, `[[04c-Modelo-Ciclo-Vida]]` y archivo `docs/mapa-procesos.md`.
-
-### 4.2 Herramientas, técnicas, métodos y estándares
-La gestión operativa se centraliza en **GitHub Projects (`PMP — grupo-29`)** mediante vistas especializadas (`Registro de Requisitos`, `Registro de Riesgos`, `Roadmap` y `Plan de Medición`). Para el dimensionamiento y programación se combinan **Análisis de Puntos de Función (FPA)**, **Planning Poker**, análisis probabilístico **PERT**, método de **Ruta Crítica (CPM)** y presupuesto con **Curva S**. Para el aseguramiento normativo y de calidad se aplican citas y prácticas de **ISO/IEC/IEEE 12207:2017** y **CMMI**, además de pruebas funcionales, de carga, seguridad y evaluación de usabilidad mediante escala **SUS**.
-
-* **Referencias de profundización:** `[[06a-Estimacion-Esfuerzos]]`, `[[06b-Presupuesto-Curva-S]]` y `[[07a-Aplicacion-Normativa]]`.
-
-### 4.3 Gestión de la infraestructura y entorno de trabajo
-El entorno de ingeniería se soporta en un repositorio Git controlado en GitHub con plantillas estandarizadas de Issues (`modulo.yml`, `requisito-funcional.yml`, `requisito-no-funcional.yml`, `riesgo.yml` y `actividad.yml`), automatización de flujo de procesos mediante GitHub Actions, entornos locales de desarrollo web y bases de datos SQL para pruebas de integración y validación.
-
-* **Referencias de profundización:** `[[03a-Mapa-Procesos-Caracterizacion]]` (Proceso de Gestión de Infraestructura y Herramientas).
+Este PMP es la línea base de la Entrega 1. Dado el enfoque iterativo e incremental, se revisa al cierre de cada hito mensual (`H1` a `H6`) y cuando se materialice un riesgo crítico o se apruebe un cambio. Cada revisión se registra en la tabla de historial del inicio de esta página y queda en el historial de commits de la wiki.
 
 ---
 
-## 5. Planificación del trabajo, cronograma y presupuesto (ISO/IEC/IEEE 16326:2009 — Cláusula 6.5)
+## 2. Referencias (16326 — Cláusula 2)
 
-### 5.1 Estructura de Desglose del Trabajo (EDT/WBS)
-El alcance del proyecto se descompone jerárquicamente en **seis paquetes principales de nivel 2** (`1.1` Gestión y planificación, `1.2` Ingeniería de requisitos, `1.3` Diseño del sistema, `1.4` Desarrollo de la plataforma, `1.5` Verificación y validación, y `1.6` Entrega y documentación), subdivididos en **29 paquetes de trabajo de nivel 3** que cubren desde la declaración de alcance hasta la entrega final de **Paperless**.
-
-* **Referencias de profundización:** `[[04b-Declaracion-Alcance]]` (sección 5 — Diagrama EDT/WBS).
-
-### 5.2 Estimación de esfuerzos y recursos
-Mediante **Análisis de Puntos de Función (FPA)** aplicado sobre los seis módulos del sistema se obtuvo un tamaño funcional ajustado de **72,08 PF**, lo que equivale a un esfuerzo total estimado de **576,64 horas de ingeniería** considerando una productividad de 8 horas/PF. De manera complementaria, la sesión colaborativa de **Planning Poker** entre los tres integrantes arrojó una estimación relativa consensuada de **61 puntos de historia**, permitiendo balancear la carga técnica entre incrementos.
-
-* **Referencias de profundización:** `[[06a-Estimacion-Esfuerzos]]` y archivo adjunto `Estimacion_Paperless_FPA_PlanningPoker.xlsx`.
-
-### 5.3 Cronograma, hitos y ruta crítica
-El cronograma abarca 24 semanas (120 días hábiles) organizadas en seis hitos mensuales (H1 a H6) y ocho macro-actividades ([ACT-01] a [ACT-08]). El análisis PERT/CPM determinó que siete de las ocho actividades conforman la ruta crítica (ACT-01 → ACT-02 → ACT-03 → ACT-04 → ACT-05 → ACT-06 → ACT-08, con holgura igual a 0 días), concentrando la construcción de los tres incrementos (H3, H4 y H5) el 50% del tiempo crítico (60 días hábiles) y alcanzando el 66,7% (80 días hábiles) al incluir la verificación integral e integración final (H6). Únicamente la elaboración de manuales técnicos y de usuario ([ACT-07]) dispone de una holgura de 5 días hábiles.
-
-* **Referencias de profundización:** `[[06b-Presupuesto-Curva-S]]`, Issues `[ACT-01]` a `[ACT-08]`, *Milestones* `H1`–`H6` y vista *"Roadmap"* del Project.
-
-### 5.4 Presupuesto, reservas y Curva S
-Valorando las `576,64 horas` estimadas a una tarifa de referencia del mercado TI colombiano de **$25.000 COP/hora**, el costo directo de ejecución asciende a **$14.416.000 COP**. Sumando una **reserva de contingencia del 10%** (**$1.441.600 COP**) para mitigar riesgos identificados, se establece un **Presupuesto Base (BAC) de $15.857.600 COP**. Adicionalmente, se contempla una **reserva de gestión del 5%** (**$792.880 COP**) para imprevistos no planificados, alcanzando un **Presupuesto Total del Proyecto de $16.650.480 COP**. La Curva S proyecta un gasto acumulado sigmoideo del 5% en el Mes 1, 15% en el Mes 2, 40% en el Mes 3, 70% en el Mes 4, 92% en el Mes 5 y 100% al cierre del Mes 6, reflejando un arranque controlado en planificación, aceleración durante los tres incrementos de construcción y estabilización en la fase final de pruebas.
-
-* **Referencias de profundización:** `[[06b-Presupuesto-Curva-S]]` (secciones 2 y 3).
+- **ISO/IEC/IEEE 12207:2017**, procesos del ciclo de vida del software. Procesos usados: planificación del proyecto (6.3.1), gestión de riesgos (6.3.4), definición de necesidades y requisitos de las partes interesadas (6.4.2), definición de arquitectura (6.4.4), definición del diseño (6.4.5), implementación (6.4.7), verificación (6.4.9) y validación (6.4.11).
+- **CMMI for Development v1.3**, áreas de proceso aplicadas: planificación del proyecto (PP), gestión de riesgos (RSKM), solución técnica (TS), integración del producto (PI), verificación (VER) y validación (VAL), junto con los objetivos genéricos de GG 2.
+- **ISO/IEC/IEEE 16326:2009**, estructura de este plan.
+- **BABOK v3**, estructura de necesidades y requisitos.
+- Enunciado del proyecto (modelo verbal) y rúbrica de la Entrega 1 del curso Calidad de Software.
 
 ---
 
-## 6. Planes de apoyo y control del proyecto (ISO/IEC/IEEE 16326:2009 — Cláusula 6.6)
+## 3. Definiciones (16326 — Cláusula 3)
 
-### 6.1 Gestión de riesgos
-La gestión de riesgos se ejecuta de forma continua mediante el proceso adaptado de ISO/IEC/IEEE 12207 y CMMI, registrando y monitoreando **seis riesgos prioritarios (`[RSG-01]` a `[RSG-06]`)** en GitHub Issues: pérdida o corrupción de documentos, acceso no autorizado, fallos en la integración del servicio OCR, retrasos en el cronograma de seis meses, fallos en copias de seguridad/restauración y defectos detectados en pruebas. Para todos ellos se definieron estrategias de mitigación preventiva y planes de contingencia con responsables asignados.
-
-* **Referencias de profundización:** `[[05a-Introduccion-Gestion-Riesgos]]`, Issues `[RSG-01]` a `[RSG-06]` y vista *"Registro de Riesgos"* del Project.
-
-### 6.2 Gestión de la calidad, verificación y validación
-El aseguramiento de la calidad se articula como proceso estratégico transversal y se materializa en los procesos críticos de Diseño (07c), Implementación (07d) y Testing (07e). Se verifica el cumplimiento de criterios de aceptación en cada historia de usuario y se validan cuantitativamente los nueve requisitos no funcionales (RNF-01 a RNF-09), incluyendo tiempos de respuesta < 2 s, disponibilidad del 99,9%, MTBF ≥ 1.000 h, usabilidad SUS ≥ 75 (meta ≥ 80) y recuperación íntegra de respaldos ≥ 99%.
-
-* **Referencias de profundización:** `[[03a-Mapa-Procesos-Caracterizacion]]`, `[[07a-Aplicacion-Normativa]]` y páginas `[[07c-Proceso-Diseno-Arquitectura]]`, `[[07d-Proceso-Implementacion]]` y `[[07e-Proceso-Testing]]`.
-
-### 6.3 Gestión de la configuración y control de cambios
-El control de versiones de código, documentación y líneas base se realiza centralizadamente en **GitHub**, vinculando cada artefacto mediante identificadores únicos (`[MOD-XX]`, `[RF-XX]`, `[RNF-XX]`, `[RSG-XX]`, `[ACT-XX]`) y flujos de revisión mediante *Pull Requests*. Cualquier modificación sobre la línea base de requisitos, alcance o cronograma requiere evaluación de impacto y aprobación formal del equipo antes de su ejecución.
-
-* **Referencias de profundización:** `[[03a-Mapa-Procesos-Caracterizacion]]` (Proceso de Gestión de Configuración) y `[[04b-Declaracion-Alcance]]`.
-
-### 6.4 Medición, seguimiento y control
-El seguimiento del avance físico y técnico se realiza mediante los tableros de **GitHub Projects** (vistas *Roadmap*, *Registro de Requisitos*, *Registro de Riesgos* y *Plan de Medición*), comparando el avance real de hitos e Issues cerrados frente a las duraciones PERT y la distribución planeada en la Curva S.
-
-* **Referencias de profundización:** `[[03a-Mapa-Procesos-Caracterizacion]]` (Proceso de Medición y Seguimiento) y `[[06b-Presupuesto-Curva-S]]`.
+| Término | Definición |
+|---|---|
+| RF / RNF | Requisito funcional / requisito no funcional. |
+| EDT (WBS) | Estructura de desglose del trabajo. |
+| FPA | Análisis de puntos de función, técnica de estimación del tamaño funcional. |
+| Planning Poker | Técnica de estimación relativa por consenso del equipo. |
+| PERT / CPM | Estimación de duraciones con tres escenarios (optimista, más probable, pesimista) y método de la ruta crítica. |
+| BAC | Presupuesto hasta la finalización: la línea base de costos, que incluye la reserva de contingencia. |
+| Reserva de contingencia / de gestión | La primera cubre riesgos identificados y forma parte de la línea base; la segunda cubre imprevistos no identificados y requiere autorización formal. |
+| MTBF / MTTR | Tiempo medio entre fallos / tiempo medio de restauración del servicio. |
+| SUS | Escala de usabilidad del sistema (*System Usability Scale*). |
+| WCAG | Pautas de accesibilidad para el contenido web. |
+| OCR | Reconocimiento óptico de caracteres. |
+| RBAC / MFA | Control de acceso basado en roles / autenticación multifactor. |
+| *Tailoring* | Adaptación justificada de una norma al contexto del proyecto. |
 
 ---
 
-## 7. Declaración explícita de brechas respecto a ISO/IEC/IEEE 16326:2009
+## 4. Contexto del proyecto (16326 — Cláusula 4)
 
-En cumplimiento del rigor normativo exigido, el equipo declara explícitamente que las siguientes secciones y planes subsidiarios contemplados en la estructura completa de **ISO/IEC/IEEE 16326:2009** **no se encuentran cubiertos** en la presente Entrega 1 (constituyendo brechas identificadas respecto al estándar completo):
+### 4.1 Modelo de proceso
 
-| Sección / Apartado ISO/IEC/IEEE 16326:2009 | Estado en el proyecto | Declaración y justificación de la brecha |
+Se adopta un **modelo de ciclo de vida iterativo e incremental con enfoque ágil**, ejecutado en seis meses: planificación y requisitos (`H1`), arquitectura y diseño (`H2`), tres incrementos de construcción (`H3`, `H4` y `H5`) y una fase final de verificación integral y entrega (`H6`). Dentro de cada incremento los procesos clave siguen la secuencia **Requisitos → Diseño → Implementación → Testing**, y los resultados de las pruebas alimentan el incremento siguiente. El mapa de procesos clave se genera con el workflow `mapa-procesos-flujo-unico.yml` en `docs/mapa-procesos.md`.
+
+* **Detalle:** `[[03a-Mapa-Procesos-Caracterizacion]]` y `[[04c-Modelo-Ciclo-Vida]]`.
+
+### 4.2 Plan de mejora de procesos
+
+La mejora continua de los procesos (indicadores de proceso, ciclo PDCA y prácticas de mejora) se desarrolla en la **Entrega 2** y se incorporará a este plan en su versión 2.0. En la versión 1.0 se declara como brecha parcial.
+
+* **Detalle:** `[[E2-04a-Ciclo-PDCA]]` y `[[E2-05a-Practicas-Mejora-Continua]]`.
+
+### 4.3 Plan de infraestructura
+
+El entorno de ingeniería se apoya en un repositorio Git en GitHub con formularios de issues estandarizados (módulo, requisito funcional, requisito no funcional, riesgo y actividad de cronograma), GitHub Projects con las vistas *Registro de Requisitos*, *Registro de Riesgos*, *Roadmap* y *Plan de Medición*, GitHub Actions para generar el mapa de procesos, y entornos locales de desarrollo web con una base de datos SQL para pruebas de integración.
+
+* **Detalle:** `[[03a-Mapa-Procesos-Caracterizacion]]` (proceso de gestión de infraestructura y herramientas).
+
+### 4.4 Métodos, herramientas y técnicas
+
+Requisitos con historias de usuario y criterios de aceptación (BABOK v3); estimación con FPA y Planning Poker; cronograma con PERT y ruta crítica (CPM) visualizado como Roadmap; presupuesto con reservas y curva S; gestión de riesgos con análisis cualitativo (probabilidad × impacto); pruebas funcionales, de carga, de seguridad y de usabilidad con SUS; y *tailoring* de ISO/IEC/IEEE 12207 y CMMI.
+
+* **Detalle:** `[[06a-Intro-Estimacion]]`, `[[06b-Presupuesto-Curva-S]]` y `[[07a-Aplicacion-Normativa]]`.
+
+### 4.5 Plan de aceptación del producto
+
+La aceptación se hace por hito, con un criterio verificable para cada uno (ver la tabla de hitos de la cláusula 5.2): aprobación de la línea base en `H1`; paquete técnico en `H2`; pruebas funcionales y de control de acceso sin defectos críticos en `H3`; extracción OCR operativa y consultas en menos de 2 s en `H4`; trazabilidad completa y restauración verificada de al menos el 99 % en `H5`; y cumplimiento de `RNF-01` a `RNF-09` con acta de entrega final en `H6`. Los criterios se formalizan en el contrato.
+
+* **Detalle:** `[[08b-Contrato]]` (cláusulas tercera y quinta).
+
+### 4.6 Organización del proyecto
+
+El equipo de desarrollo del grupo 29 asume de forma distribuida los roles de liderazgo técnico, arquitectura, desarrollo de incrementos, aseguramiento de calidad, gestión de riesgos y administración de configuración en GitHub. Para garantizar rigor metodológico, cada integrante lidera y puede defender un ejercicio completo de *tailoring* (Paso 5 de riesgos, Paso 6 de estimación, cronograma y presupuesto, y los tres procesos críticos del Paso 7: diseño, implementación y testing); el reparto queda registrado en la página `Home`. Ningún artefacto es propiedad de una sola persona: cada uno pasa por revisión cruzada antes de consolidarse.
+
+**Interesados del dominio.** Siete actores: el empleado o usuario del sistema, el administrador, el gerente de Recursos Humanos, el gerente de TI, el director de la organización, el responsable de copias de seguridad y el personal autorizado para consultar o modificar documentos.
+
+**Interfaces externas.** El motor OCR, el gestor SQL, el servicio de autenticación institucional con MFA, el servicio de copias de seguridad y el sistema de almacenamiento de archivos. El docente y el monitor actúan como representantes del cliente para validar entregables y resolver dudas de alcance.
+
+* **Detalle:** `[[02b-Actores]]`, `[[02e-Requisitos-Interfaz]]` y la página `Home` de la wiki.
+
+---
+
+## 5. Planificación del proyecto (16326 — Cláusula 5)
+
+### 5.1 Inicio del proyecto
+
+**Plan de estimación.** El tamaño funcional se estimó con **FPA** sobre los seis módulos (**72,08 PF ajustados**) y, con una productividad de 8 h/PF, resulta un esfuerzo de **576,64 horas**. En paralelo, una sesión de **Planning Poker** entre los integrantes arrojó **61 puntos de historia**. Los resultados se consolidan en una hoja de cálculo adjunta a la wiki.
+
+**Plan de personal y recursos.** Los roles se distribuyen entre los integrantes del equipo (cláusula 4.6). No hay adquisiciones de hardware ni licencias comerciales: se usan herramientas gratuitas o ya disponibles para el equipo. No se elaboró un plan de capacitación (ver brechas).
+
+* **Detalle:** `[[06a-Intro-Estimacion]]`.
+
+### 5.2 Planes de trabajo del proyecto
+
+**EDT.** El trabajo se descompone en seis paquetes de nivel 2 (`1.1` gestión y planificación, `1.2` ingeniería de requisitos, `1.3` diseño del sistema, `1.4` desarrollo de la plataforma, `1.5` verificación y validación, `1.6` entrega y documentación), subdivididos en 29 paquetes de trabajo de nivel 3.
+
+**Cronograma.** 24 semanas organizadas en seis hitos y ocho actividades (`[ACT-01]` a `[ACT-08]`). El análisis PERT y de ruta crítica determinó que siete de las ocho actividades son críticas, con holgura cero: `ACT-01 → ACT-02 → ACT-03 → ACT-04 → ACT-05 → ACT-06 → ACT-08`. Los tres incrementos de construcción concentran el 50 % del tiempo crítico (60 de 120 días hábiles); con la verificación integral final llegan al 66,7 % (80 días hábiles). La elaboración de los manuales (`[ACT-07]`) es la única actividad fuera de la ruta crítica.
+
+| Hito | Contenido | Fecha límite | Actividades |
+|---|---|---|---|
+| `H1` | Planificación y línea base de requisitos | 4 ene 2027 | `ACT-01`, `ACT-02` |
+| `H2` | Arquitectura, modelo SQL y contratos de interfaz | 4 feb 2027 | `ACT-03` |
+| `H3` | Incremento 1: `MOD-01` y `MOD-02` | 4 mar 2027 | `ACT-04` |
+| `H4` | Incremento 2: `MOD-03` y `MOD-04` | 4 abr 2027 | `ACT-05` |
+| `H5` | Incremento 3: `MOD-05` y `MOD-06` | 4 may 2027 | `ACT-06` |
+| `H6` | Verificación integral, manuales y entrega | 4 jun 2027 | `ACT-07`, `ACT-08` |
+
+**Presupuesto.** Costo directo de **$14.416.000 COP** (576,64 h a $25.000 COP/h), más una **reserva de contingencia del 10 %** ($1.441.600 COP) que conforma el presupuesto base **BAC = $15.857.600 COP**, y una **reserva de gestión del 5 %** sobre el BAC ($792.880 COP), de uso autorizado, para un total de **$16.650.480 COP**. La curva S acumulada es 5 % en el mes 1, 15 % en el 2, 40 % en el 3, 70 % en el 4, 92 % en el 5 y 100 % en el 6.
+
+* **Detalle:** `[[04b-Declaracion-Alcance]]` (EDT), `[[06b-Presupuesto-Curva-S]]`, issues `[ACT-01]` a `[ACT-08]`, milestones `H1` a `H6` y vista *Roadmap*.
+
+---
+
+## 6. Evaluación y control del proyecto (16326 — Cláusula 6)
+
+### 6.1 Plan de gestión de requisitos
+
+Los requisitos viven en GitHub Issues, organizados por módulo (`[MOD-XX]`) con sus requisitos como sub-issues (`[RF-XX]` y `[RNF-XX]`). Cada RF lleva historia de usuario y criterios de aceptación; cada RNF lleva característica, enunciado, métrica y umbral. La vista *Registro de Requisitos* da la trazabilidad módulo → requisito, y cada commit y pull request referencia el identificador del requisito que implementa.
+
+### 6.2 Plan de control de cambios de alcance
+
+Todo cambio al alcance, a los requisitos o al cronograma se registra como solicitud de cambio en GitHub Issues, con evaluación de impacto en esfuerzo (horas FPA), cronograma (ruta crítica) y costo, y requiere aprobación escrita antes de ejecutarse. Los cambios mayores aprobados se financian con la reserva de gestión.
+
+### 6.3 Plan de control del cronograma
+
+El avance se compara contra las duraciones PERT y los hitos mediante la vista *Roadmap* y el cierre de issues por milestone. Un retraso en una actividad crítica se trata como riesgo `[RSG-04]` y activa su plan de contingencia.
+
+### 6.4 Plan de control del presupuesto
+
+La línea base de costos es el BAC y su distribución en la curva S. El seguimiento por valor ganado (CPI y SPI con costos reales) no se aplica en la versión 1.0 porque aún no hay ejecución (ver brechas).
+
+### 6.5 Plan de aseguramiento de la calidad
+
+La calidad se verifica contra los nueve requisitos no funcionales (`RNF-01` a `RNF-09`), con umbrales medibles: tiempo de respuesta menor a 2 s, disponibilidad del 99,9 %, MTBF mayor o igual a 1.000 h, usabilidad SUS mayor o igual a 80, accesibilidad WCAG, seguridad (cifrado y MFA) y recuperación íntegra de al menos el 99 % de las copias de seguridad. Los procesos críticos de Diseño, Implementación y Testing se caracterizan con *tailoring* de ISO/IEC/IEEE 12207 y CMMI.
+
+* **Detalle:** `[[07a-Aplicacion-Normativa]]`, `[[07c-Proceso-Diseño-Arquitectura]]`, `[[07d-Proceso-Implementacion]]` y `[[07e-Proceso-Testing]]`.
+
+### 6.6 Planes de gestión de subcontratistas
+
+No hay subcontratación. El motor OCR y el servicio de autenticación son servicios externos tratados como dependencias técnicas: se integran mediante interfaces desacopladas y su indisponibilidad se gestiona como riesgo `[RSG-03]` (ver brechas).
+
+### 6.7 Plan de cierre del proyecto
+
+El cierre se formaliza en `H6` con el acta de entrega final, la verificación de los requisitos no funcionales y una garantía de tres meses por defectos del desarrollo original, según el contrato. No se definió un plan de lecciones aprendidas (ver brechas).
+
+---
+
+## 7. Entrega del producto (16326 — Cláusula 7)
+
+El producto se entrega de forma incremental: cada incremento (`H3`, `H4`, `H5`) se verifica antes de aceptarse y el producto completo se entrega en `H6` junto con los manuales técnico y de usuario. La entrega se acepta con el acta de entrega final y se paga contra la aprobación de cada hito (ver `[[08b-Contrato]]`). El despliegue en infraestructura real del cliente y la migración de datos quedan fuera del alcance académico (ver brechas).
+
+---
+
+## 8. Planes de los procesos de apoyo (16326 — Cláusula 8)
+
+### 8.1 Supervisión del proyecto y ambiente de trabajo
+
+La coordinación se hace íntegramente en GitHub (wiki, issues, Project y Actions). El seguimiento usa las vistas del Project y los commits de la wiki, que permiten reconstruir quién hizo qué y en qué orden.
+
+### 8.2 Gestión de decisiones
+
+Las decisiones de alcance, diseño y priorización se registran en los issues correspondientes y en las páginas de la wiki (por ejemplo, la elección del modelo de ciclo de vida en `[[04c-Modelo-Ciclo-Vida]]` y la selección de procesos críticos en `[[07a-Aplicacion-Normativa]]`).
+
+### 8.3 Gestión de riesgos
+
+La gestión de riesgos es continua: identificación, análisis (probabilidad × impacto), respuesta (evitar, transferir, mitigar o aceptar) y seguimiento. La línea base contiene seis riesgos prioritarios (`[RSG-01]` a `[RSG-06]`): pérdida o corrupción de documentos, acceso no autorizado, fallos en la integración con el OCR, retrasos en el cronograma, fallos en copias de seguridad y restauración, y defectos detectados en pruebas. Cada uno tiene responsable, estrategia y plan de contingencia.
+
+* **Detalle:** `[[05a-Intro-Gestion-Riesgos]]`, issues `[RSG-01]` a `[RSG-06]` y vista *Registro de Riesgos*.
+
+### 8.4 Gestión de la configuración
+
+El control de versiones de código, documentación y líneas base se hace en Git y GitHub, con identificadores únicos (`[MOD-XX]`, `[RF-XX]`, `[RNF-XX]`, `[RSG-XX]`, `[ACT-XX]`) y revisión por pull request. Cualquier modificación a las líneas base de requisitos, alcance o cronograma requiere evaluación de impacto y aprobación del equipo.
+
+### 8.5 Gestión de la información
+
+La documentación narrativa vive en la wiki, los registros estructurados en issues y el mapa de procesos generado en `docs/`. La confidencialidad de los datos de los usuarios y de los documentos sigue la Ley 1581 de 2012, como se pacta en el contrato.
+
+### 8.6 Aseguramiento de la calidad
+
+Ver la cláusula 6.5. La revisión cruzada entre integrantes antes de consolidar cada artefacto es la práctica de aseguramiento de calidad sobre los entregables de gestión.
+
+### 8.7 Medición
+
+El avance físico y técnico se mide con las vistas del Project (*Roadmap*, *Registro de Requisitos*, *Registro de Riesgos* y *Plan de Medición*), comparando el avance real contra las duraciones PERT y la curva S. Los indicadores de proceso se definen en la Entrega 2.
+
+### 8.8 Revisiones y auditorías
+
+Cada artefacto lo revisa un integrante distinto de quien lo elaboró, y la evidencia queda como comentarios en issues o commits de verificación en la wiki. No se planificaron auditorías formales externas (ver brechas).
+
+### 8.9 Verificación y validación
+
+La verificación comprueba cada requisito contra sus criterios de aceptación y umbrales (pruebas unitarias, de integración, de carga, de seguridad y de restauración de copias). La validación confirma, en un entorno representativo, que el sistema resuelve las necesidades de negocio (`N-1` a `N-7`) y alcanza SUS ≥ 80.
+
+* **Detalle:** `[[07e-Proceso-Testing]]`.
+
+---
+
+## 9. Planes adicionales (16326 — Cláusula 9)
+
+- **Protección de datos y seguridad de la información.** Cifrado en tránsito y en reposo, control de acceso por roles, MFA y registro de auditoría inmutable, con tratamiento de datos personales conforme a la Ley 1581 de 2012 (ver `[[08b-Contrato]]`).
+- **Respaldo y recuperación.** El módulo `[MOD-06]` realiza copias periódicas cifradas con verificación de integridad por hash y restauración verificada.
+
+---
+
+## Declaración explícita de brechas respecto a ISO/IEC/IEEE 16326:2009
+
+| Cláusula de la norma | Estado | Brecha y justificación |
 |---|---|---|
-| **Plan de Gestión de Adquisiciones (*Acquisition Management Plan* — Cláusula 6.6.4)** | **Brecha declarada (No cubierto)** | El proyecto no contempla compras reales de hardware, licenciamiento comercial ni subcontratación de proveedores externos en esta etapa, por lo que no se elaboró un plan de adquisiciones ni criterios de selección de proveedores. |
-| **Plan de Capacitación y Entrenamiento (*Training Plan* — Cláusula 6.6.6)** | **Brecha declarada (No cubierto)** | Si bien se contempla la entrega de manuales técnicos y de usuario (`[ACT-07]`), no se ha diseñado un programa formal de capacitación, cronograma de sesiones ni evaluación de competencias para los usuarios finales de la organización cliente. |
-| **Plan de Transición, Despliegue Operativo y Retiro (*Transition and Disposal Plan* — Cláusula 6.6.7 / 6.7)** | **Brecha declarada (No cubierto)** | Debido a que el alcance excluye la migración masiva de archivos históricos reales y el soporte/operación post-entrega, no se documentaron procedimientos de puesta en producción en infraestructura real, migración de datos heredados ni retiro del sistema. |
-| **Gestión del Valor Ganado detallada (*Earned Value Management — EVM*, métricas CPI/SPI en ejecución — Cláusula 6.6.2)** | **Brecha parcial (Solo línea base)** | Se definió la línea base de costos (BAC y Curva S), pero al encontrarse el proyecto en fase de planificación (Entrega 1), aún no se registran mediciones reales de costo actual (AC), valor ganado (EV) ni índices de desempeño (CPI/SPI). |
-| **Plan de Seguridad Física y Continuidad del Negocio (*Disaster Recovery Plan* operativo — Cláusula 6.6)** | **Brecha parcial** | Aunque se especificó el módulo de copias de seguridad y recuperación (`[MOD-06]`) y controles de acceso lógico, no existe un plan organizacional de recuperación ante desastres físicos ni acuerdos de nivel de servicio (SLA) con proveedores de nube. |
+| **4.2 Plan de mejora de procesos** | Parcial | Se desarrolla en la Entrega 2 (KPI de proceso, ciclo PDCA y prácticas de mejora) y se incorporará en la versión 2.0 del PMP. |
+| **4.5 Plan de aceptación del producto** | Parcial | Hay criterios de aceptación por hito en el contrato, pero no un plan de pruebas de aceptación detallado con casos y responsables. |
+| **5.1 Inicio del proyecto (plan de personal y capacitación)** | Parcial | Se definen roles pero no un calendario de disponibilidad por integrante ni un plan formal de capacitación del equipo o de los usuarios finales. |
+| **6.4 Control del presupuesto** | Parcial | Existe la línea base (BAC y curva S), pero sin ejecución no hay costo real, valor ganado ni índices CPI y SPI. |
+| **6.6 Gestión de subcontratistas** | No cubierto | No hay subcontratación. Los servicios externos (OCR y autenticación) se gestionan como dependencias y riesgo, sin acuerdos de nivel de servicio con terceros. |
+| **6.7 Cierre del proyecto** | Parcial | Se define el acta final y la garantía, pero no un plan de lecciones aprendidas ni de archivo del proyecto. |
+| **7 Entrega del producto** | Parcial | No hay plan de despliegue en infraestructura real, de migración de datos ni de transición operativa, porque el alcance excluye la operación posterior. |
+| **8.2 Gestión de decisiones** | Parcial | Las decisiones se registran en issues y wiki, pero sin un proceso formal de análisis de alternativas para todas ellas. |
+| **8.8 Revisiones y auditorías** | Parcial | Se hace revisión cruzada entre integrantes; no se planifican auditorías formales ni revisiones con el cliente. |
+| **9 Planes adicionales (continuidad ante desastres)** | Parcial | Hay respaldo y restauración lógica (`MOD-06`), pero no un plan organizacional de recuperación ante desastres físicos ni acuerdos de nivel de servicio con proveedores de nube. |
