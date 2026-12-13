@@ -42,6 +42,31 @@ A partir de los procesos caracterizados en el mapa de procesos del proyecto (`[[
 
 ---
 
+### 1.4 Análisis de Pareto: ¿qué procesos concentran la mayor parte de los vínculos?
+
+Para aplicar el principio de Pareto de forma verificable, se contó cuántos vínculos tiene cada proceso con los requisitos no funcionales (tabla 1.1), los riesgos (tabla 1.2) y las actividades de la ruta crítica (tabla 1.3). Cada celda "Sí" de esas tablas cuenta como un vínculo por cada RNF, RSG o ACT que se menciona; en total hay **74 vínculos**. Los procesos se ordenan de mayor a menor número de vínculos:
+
+| Proceso | RNF | RSG | ACT | Vínculos | % del total | % acumulado |
+|---|---:|---:|---:|---:|---:|---:|
+| Implementación del software | 9 | 5 | 3 | **17** | 23.0 % | 23.0 % |
+| Integración y pruebas (Testing) | 9 | 4 | 1 | **14** | 18.9 % | 41.9 % |
+| Diseño y arquitectura del sistema | 6 | 4 | 1 | **11** | 14.9 % | 56.8 % |
+| Análisis y gestión de requisitos | 9 | 0 | 1 | **10** | 13.5 % | 70.3 % |
+| Gestión de la calidad | 9 | 0 | 0 | **9** | 12.2 % | 82.4 % |
+| Gestión de riesgos | 0 | 6 | 0 | **6** | 8.1 % | 90.5 % |
+| Gestión de infraestructura y herramientas | 3 | 0 | 0 | **3** | 4.1 % | 94.6 % |
+| Gestión y dirección del proyecto | 0 | 1 | 1 | **2** | 2.7 % | 97.3 % |
+| Gestión de configuración | 0 | 2 | 0 | **2** | 2.7 % | 100.0 % |
+
+**Lectura del resultado.** Los tres primeros procesos (Implementación, Testing y Diseño) concentran el **56,8 %** de los vínculos, y se necesitan cinco procesos para superar el 80 % que sugiere la regla de Pareto. El conteo es sin ponderar (todos los vínculos pesan igual), por lo que sirve como criterio de priorización y no como medida exacta de riesgo.
+
+**Decisión del equipo.** Se mantienen tres procesos, que es el mínimo exigido, y se seleccionan los tres con más vínculos. Los dos procesos siguientes que completarían el 80 % no se caracterizan aquí por razones distintas:
+
+- *Análisis y gestión de requisitos* ya cuenta con un ejercicio de *tailoring* resuelto como referencia del curso (`02a-Tailoring-Normativo-Requisitos`).
+- *Gestión de la calidad* se desarrolla en la Entrega 2 (plan de calidad, KPI de proceso y ciclo PDCA).
+
+---
+
 ## 2. Selección consolidada (mínimo 3, principio de Pareto)
 
 Aplicando el principio de Pareto, se seleccionan **tres (3) procesos clave críticos** que concentran el mayor impacto transversal sobre el cumplimiento de los atributos de calidad (rendimiento, disponibilidad, seguridad e integridad), la mitigación de los riesgos de severidad alta y la estabilidad de la ruta crítica de 120 días hábiles:
