@@ -77,9 +77,9 @@ Se adopta un **modelo de ciclo de vida iterativo e incremental con enfoque ágil
 
 ### 4.2 Plan de mejora de procesos
 
-La mejora continua de los procesos (indicadores de proceso, ciclo PDCA y prácticas de mejora) se desarrolla en la **Entrega 2** y se incorporará a este plan en su versión 2.0. En la versión 1.0 se declara como brecha parcial.
+La mejora continua se apoya en tres mecanismos. **Indicadores:** cada proceso crítico (Diseño y arquitectura, Implementación y Testing) se controla con tres KPI, cada uno con meta y umbral de alerta; cuando un KPI cruza su umbral se abre un análisis. **Ciclo formal (PDCA):** el análisis sigue disparo, Ishikawa, cinco porqués, plan de acción, ejecución piloto, verificación y estandarización; en la Entrega 2 se simuló un ciclo sobre la tasa de éxito de integración del proceso de Implementación, y su resultado cambió la definición del proceso, las plantillas del repositorio y la regla de congelamiento de contratos (ver 8.4). **Prácticas permanentes:** integración continua con pruebas de contrato, revisión por pares con lista de chequeo, retrospectiva al cierre de cada incremento y gobierno de contratos de interfaz.
 
-* **Detalle:** `[[E2-04a-Ciclo-PDCA]]` y `[[E2-05a-Practicas-Mejora-Continua]]`.
+* **Detalle:** [[E2-03b-KPI-Diseño-Arquitectura]], [[E2-03c-KPI-Implementacion]], [[E2-03d-KPI-Testing]], [[E2-04a-Ciclo-PDCA]] y [[E2-05a-Practicas-Mejora-Continua]].
 
 ### 4.3 Plan de infraestructura
 
