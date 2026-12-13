@@ -4,7 +4,7 @@
 
 ---
 
-Seleccione **como mínimo tres (3) prácticas** que el equipo aplicará en el proyecto, con **al menos una técnica y una de gestión**. Cada práctica se elige porque **impacta al menos un KPI del Paso 3**. Fuentes de referencia: lo visto en clase y las prácticas del CMMI (incluidas las de los ejercicios de *tailoring* de la Entrega 1).
+Las prácticas siguientes son hábitos pequeños y constantes que el equipo aplica en cada incremento (`H3`, `H4`, `H5`) y que hacen más efectivos los ciclos formales como el de [[E2-04a-Ciclo-PDCA]]. Cada una se eligió porque mueve al menos un KPI de los procesos críticos de la Entrega 1 (Diseño y arquitectura, Implementación y Testing). Son compatibles con el ciclo de vida iterativo e incremental de [[04c-Modelo-Ciclo-Vida]]: todas se ejecutan dentro de cada incremento o en su cierre.
 
 | Práctica | Naturaleza (técnica o de gestión) | Descripción de cómo se aplicará en el proyecto | Proceso que refuerza (mapa de procesos) | KPI que impacta (y enlace a su página `E2-03b-KPI-<Proceso>` o la que corresponda) |
 |---|---|---|---|---|
