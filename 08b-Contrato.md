@@ -92,7 +92,8 @@ Toda solicitud de modificación al alcance, requisitos funcionales (`RF-01` a `R
 
 ### CLÁUSULA NOVENA — SOLUCIÓN DE CONTROVERSIAS Y TERMINACIÓN
 1. **Solución directa:** Cualquier diferencia técnica o contractual derivada de la interpretación o ejecución de este contrato será resuelta en primera instancia mediante arreglo directo entre el Líder de Proyecto y el Gerente de TI de **EL CLIENTE** dentro de los **diez (10) días hábiles** siguientes a su notificación. De no lograrse acuerdo, se acudirá a conciliación ante un centro autorizado en Medellín, Antioquia.
-2. **Causales de terminación:** El contrato podrá darse por terminado por mutuo acuerdo, por incumplimiento grave de las obligaciones de seguridad o confidencialidad, o cuando las penalizaciones por mora superen el tope máximo del **10%** establecido en la Cláusula Sexta.
+2. **Causales de terminación:** El contrato podrá darse por terminado por mutuo acuerdo, por incumplimiento grave de las obligaciones de seguridad o confidencialidad, cuando las penalizaciones por mora superen el tope máximo del **10%** establecido en la Cláusula Sexta, o por mora de **EL CLIENTE** superior a sesenta (60) días en el pago de un desembolso. En caso de terminación anticipada se pagarán los hitos aceptados y las horas efectivamente trabajadas en el hito en curso.
+
 
 ---
 
