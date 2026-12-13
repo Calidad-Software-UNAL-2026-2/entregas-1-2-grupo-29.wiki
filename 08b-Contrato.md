@@ -134,6 +134,11 @@ Para evitar controversias, las partes acuerdan las siguientes consecuencias:
 | Pérdida de datos de prueba por falla de **EL PROVEEDOR** | Remediación en 10 días hábiles y descuento de la Cláusula Sexta, numeral 2. |
 | Mora de **EL CLIENTE** en el pago por más de 30 días | **EL PROVEEDOR** puede suspender el trabajo hasta que se regularice el pago, sin penalización. |
 
+---
+
+### CLÁUSULA DÉCIMA CUARTA — SEGURIDAD DE LA INFORMACIÓN E INCIDENTES
+**EL PROVEEDOR** aplicará cifrado, control de acceso por roles y autenticación multifactor, y notificará a **EL CLIENTE** cualquier incidente que comprometa datos personales o documentos dentro de las **setenta y dos (72) horas** siguientes a conocerlo, con la descripción del alcance, las medidas tomadas y las acciones recomendadas. Durante el desarrollo solo se usarán datos de prueba, nunca documentos reales del cliente, salvo autorización escrita.
+
 
 ---
 
