@@ -2,8 +2,8 @@
 
 ## 1. Identificación del proceso
 
-- **Proceso:** Diseño y arquitectura del sistema (correspondiente a *6.4.3 Architecture Definition* y *6.4.4 Design Definition* de ISO/IEC/IEEE 12207:2017, y *Technical Solution (TS)* de CMMI).
-- **Caracterización en la Entrega 1:** [[07c-Proceso-Diseno-Arquitectura]]
+- **Proceso:** Diseño y arquitectura del sistema (correspondiente a *6.4.4 Architecture Definition* y *6.4.5 Design Definition* de ISO/IEC/IEEE 12207:2017, y *Technical Solution (TS)* de CMMI).
+- **Caracterización en la Entrega 1:** [[07c-Proceso-Diseño-Arquitectura]]
 - **Por qué fue crítico:** **Calidad, Riesgos y Ruta crítica** — Define las decisiones estructurales que habilitan la seguridad RBAC/MFA (`#14`, `#15`), el rendimiento de carga y búsqueda (`#23`, `#30`, `#35`) y la integridad de respaldos (`#46`), mitiga los riesgos de acceso no autorizado (`#3` `[RSG-02]`), fallo de integración OCR (`#4` `[RSG-03]`) y pérdida de respaldos (`#6` `[RSG-05]`), y soporta directamente la actividad crítica `#49` (`[ACT-03]`, holgura cero), tal como quedó registrado en [[07a-Aplicacion-Normativa]].
 
 ## 2. Objetivo GQM
