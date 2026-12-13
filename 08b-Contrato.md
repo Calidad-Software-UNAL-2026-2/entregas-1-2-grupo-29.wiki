@@ -119,6 +119,21 @@ Durante los tres (3) meses de garantía de la Cláusula Quinta, las partes acuer
 
 La disponibilidad del 99,9 % se mide mensualmente, excluyendo las ventanas de mantenimiento programado notificadas con 48 horas de antelación. El restablecimiento en una hora es coherente con el MTBF de 1.000 horas: con un tiempo medio de restauración de 1 hora, la disponibilidad esperada es 1.000 / (1.000 + 1) ≈ 99,9 %. Con 24 horas de restauración sería de solo ≈ 97,7 %, por lo que la corrección en 24 horas aplica a la solución definitiva del defecto y no a la restauración del servicio.
 
+---
+
+### CLÁUSULA DÉCIMA TERCERA — ESCENARIOS DE INCUMPLIMIENTO Y CAMBIO DE ALCANCE
+Para evitar controversias, las partes acuerdan las siguientes consecuencias:
+
+| Escenario | Consecuencia pactada |
+|---|---|
+| **EL PROVEEDOR** retrasa una actividad crítica por más de 5 días hábiles | Multa moratoria de la Cláusula Sexta, numeral 1. |
+| **EL CLIENTE** demora la aprobación de un hito o la entrega de insumos | Se amplía el plazo por los días de demora; sin multa para **EL PROVEEDOR**. |
+| **EL CLIENTE** solicita una funcionalidad nueva | Solicitud de Cambio (Cláusula Séptima): se estima en horas FPA, se cotiza a $25.000 COP/hora y se financia con la reserva de gestión u otrosí; el cronograma se ajusta de común acuerdo. |
+| **EL CLIENTE** pide eliminar o reducir alcance | Se reajusta el precio del hito afectado en proporción a las horas FPA retiradas. |
+| Falla del proveedor del motor OCR | Aplica el eximente de la Cláusula Sexta, numeral 3, siempre que se cumpla la condición allí descrita. |
+| Pérdida de datos de prueba por falla de **EL PROVEEDOR** | Remediación en 10 días hábiles y descuento de la Cláusula Sexta, numeral 2. |
+| Mora de **EL CLIENTE** en el pago por más de 30 días | **EL PROVEEDOR** puede suspender el trabajo hasta que se regularice el pago, sin penalización. |
+
 
 ---
 
