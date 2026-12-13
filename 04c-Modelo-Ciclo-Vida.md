@@ -37,3 +37,7 @@ Además, este modelo ofrece las siguientes ventajas para el proyecto:
 - **Flexibilidad ante cambios:** facilita realizar ajustes en los requisitos o diseños cuando se identifican nuevas necesidades o dificultades técnicas.
 - **Validación continua:** permite revisar el funcionamiento de las funcionalidades desarrolladas y comprobar que respondan a las necesidades identificadas.
 - **Control del desarrollo:** facilita realizar seguimiento al avance del proyecto y verificar los resultados obtenidos en cada iteración.
+
+## Diagrama del modelo de ciclo de vida
+
+![Ciclo de vida](imagenes/ciclo-vida.png)
