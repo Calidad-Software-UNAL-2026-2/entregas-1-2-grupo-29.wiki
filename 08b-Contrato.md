@@ -99,6 +99,13 @@ Toda solicitud de modificación al alcance, requisitos funcionales (`RF-01` a `R
 ### CLÁUSULA DÉCIMA — OBLIGACIONES DE EL CLIENTE
 Para que **EL PROVEEDOR** pueda cumplir los plazos, **EL CLIENTE** se obliga a: (a) designar un representante con autoridad para aprobar requisitos y entregables; (b) entregar, a más tardar en el Hito `H1`, un conjunto representativo de documentos de prueba (sin datos reales sensibles) y el acceso al entorno donde correrá el servicio de autenticación institucional; (c) responder las consultas de **EL PROVEEDOR** y revisar cada entregable dentro de los **cinco (5) días hábiles** siguientes a su recepción; y (d) pagar cada desembolso dentro de los **diez (10) días hábiles** siguientes a la aprobación del hito. Cuando un incumplimiento de **EL CLIENTE** retrase una actividad de la ruta crítica, el plazo del hito afectado se amplía por los mismos días de retraso y no se aplica la multa de la Cláusula Sexta.
 
+---
+
+### CLÁUSULA DÉCIMA PRIMERA — PROCEDIMIENTO DE ACEPTACIÓN
+1. **EL PROVEEDOR** notificará la entrega de cada hito mediante el cierre del milestone correspondiente en GitHub, adjuntando el informe de pruebas.
+2. **EL CLIENTE** dispondrá de cinco (5) días hábiles para aceptar el entregable o presentar observaciones por escrito. Pasado ese plazo sin pronunciamiento, el entregable se entiende aceptado.
+3. Las observaciones se clasifican por severidad: **crítica** (impide usar una función esencial o expone datos), **mayor** (afecta una función con alternativa) y **menor** (cosmética o de bajo impacto). Un entregable con defectos críticos no se acepta; con defectos mayores o menores se acepta con compromiso de corrección, sin afectar el pago del hito salvo lo previsto en la Cláusula Sexta.
+
 
 ---
 
