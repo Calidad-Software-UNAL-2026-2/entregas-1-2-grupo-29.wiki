@@ -214,7 +214,7 @@ Ver la cláusula 6.5. La revisión cruzada entre integrantes antes de consolidar
 
 ### 8.7 Medición
 
-El avance físico y técnico se mide con las vistas del Project (*Roadmap*, *Registro de Requisitos*, *Registro de Riesgos* y *Plan de Medición*), comparando el avance real contra las duraciones PERT y la curva S. Los indicadores de proceso se definen en la Entrega 2.
+El avance físico y técnico se mide con las vistas del Project (*Roadmap*, *Registro de Requisitos*, *Registro de Riesgos* y *Plan de Medición*), comparando el avance real contra las duraciones PERT y la curva S. Los indicadores de proceso (tres KPI por proceso crítico, con meta y umbral de alerta) se recolectan semanalmente o al cierre de cada incremento, según su definición, desde los issues, Pull Requests y el Roadmap del Project; las medidas de producto y de calidad en uso se recolectan en los hitos `H3` a `H6`. Si un KPI cruza su umbral se activa el ciclo de mejora descrito en 4.2.
 
 ### 8.8 Revisiones y auditorías
 
