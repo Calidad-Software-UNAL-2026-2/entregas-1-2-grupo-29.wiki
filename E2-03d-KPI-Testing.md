@@ -4,7 +4,7 @@
 
 - **Proceso:** Testing — Verificación y validación (correspondiente a los procesos *6.4.9 Verification* y *6.4.11 Validation* de ISO/IEC/IEEE 12207:2017, y *Verification (VER)* / *Validation (VAL)* de CMMI).
 - **Caracterización en la Entrega 1:** [[07e-Proceso-Testing]]
-- **Por qué fue crítico:** **Calidad, Riesgos y Ruta crítica** — Constituye la última barrera de control para validar los 24 RF y 9 RNF (`RNF-01` a `RNF-09`: tiempos `< 2 s`, disponibilidad `99,9%`, recuperación `>= 99%` y usabilidad `SUS >= 75`, meta `>= 80`), mitiga los riesgos de acceso no autorizado (`#3` `[RSG-02]`), fallos OCR (`#4` `[RSG-03]`), pérdida de respaldos (`#6` `[RSG-05]`) y defectos tardíos (`#7` `[RSG-06]`), y cierra la actividad terminal de la ruta crítica `#54` (`[ACT-08]`, holgura cero, 20 días hábiles), tal como quedó registrado en [[07a-Aplicacion-Normativa]].
+- **Por qué fue crítico:** **Calidad, Riesgos y Ruta crítica** — Constituye la última barrera de control para validar los 24 RF y 9 RNF (`RNF-01` a `RNF-09`: tiempos `< 2 s`, disponibilidad `99,9%`, recuperación `>= 99%` y usabilidad `SUS >= 80`), mitiga los riesgos de acceso no autorizado (`#3` `[RSG-02]`), fallos OCR (`#4` `[RSG-03]`), pérdida de respaldos (`#6` `[RSG-05]`) y defectos tardíos (`#7` `[RSG-06]`), y cierra la actividad terminal de la ruta crítica `#54` (`[ACT-08]`, holgura cero, 20 días hábiles), tal como quedó registrado en [[07a-Aplicacion-Normativa]].
 
 ## 2. Objetivo GQM
 
