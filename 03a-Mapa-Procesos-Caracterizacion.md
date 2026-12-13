@@ -129,3 +129,7 @@ Cuando se identifican errores, cambios o nuevas necesidades, se pueden ajustar l
 Una vez que los incrementos cumplen los criterios de aceptación y se encuentran preparados para su entrega, se realizan las actividades de despliegue y transición. Posteriormente, la operación y el mantenimiento permiten conservar el funcionamiento de Paperless y atender incidentes o necesidades de recuperación.
 
 Los procesos estratégicos y de apoyo acompañan el ciclo de vida y proporcionan dirección, control, recursos y seguimiento durante el desarrollo.
+
+## Diagrama del mapa de procesos
+
+![Mapa de procesos](imagenes/mapa-procesos.png)
