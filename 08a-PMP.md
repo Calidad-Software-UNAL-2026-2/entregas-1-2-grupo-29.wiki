@@ -164,7 +164,9 @@ La línea base de costos es el BAC y su distribución en la curva S. El seguimie
 
 La calidad se verifica contra los nueve requisitos no funcionales (`RNF-01` a `RNF-09`), con umbrales medibles: tiempo de respuesta menor a 2 s, disponibilidad del 99,9 %, MTBF mayor o igual a 1.000 h, usabilidad SUS mayor o igual a 80, accesibilidad WCAG, seguridad (cifrado y MFA) y recuperación íntegra de al menos el 99 % de las copias de seguridad. Los procesos críticos de Diseño, Implementación y Testing se caracterizan con *tailoring* de ISO/IEC/IEEE 12207 y CMMI.
 
-* **Detalle:** `[[07a-Aplicacion-Normativa]]`, `[[07c-Proceso-Diseño-Arquitectura]]`, `[[07d-Proceso-Implementacion]]` y `[[07e-Proceso-Testing]]`.
+**Plan de calidad (versión 2.0).** Se controlan tres perspectivas con el modelo de la ISO/IEC 25010:2011: *calidad de producto* (cinco características seleccionadas: eficiencia de desempeño, usabilidad, fiabilidad, seguridad y mantenibilidad, con medidas de la ISO/IEC 25023 registradas como issues `[CAR-XX]` y `[MED-XX]` en la vista *Plan de Medición* del Project); *calidad en uso* (tres escenarios de uso y medidas de la ISO/IEC 25022 sobre efectividad, eficiencia, satisfacción y ausencia de riesgo); y *calidad del proceso* (nueve KPI en los tres procesos críticos). Como el sistema aún no está construido, las medidas se aplican a partir de los hitos `H3` a `H6`.
+
+* **Detalle:** [[07a-Aplicacion-Normativa]], [[07c-Proceso-Diseño-Arquitectura]], [[07d-Proceso-Implementacion]], [[07e-Proceso-Testing]], [[E2-01a-Seleccion-Caracteristicas]] y [[E2-02a-Calidad-En-Uso]].
 
 ### 6.6 Planes de gestión de subcontratistas
 
