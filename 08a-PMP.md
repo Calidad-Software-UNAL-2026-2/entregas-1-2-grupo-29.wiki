@@ -222,7 +222,7 @@ Cada artefacto lo revisa un integrante distinto de quien lo elaboró, y la evide
 
 ### 8.9 Verificación y validación
 
-La verificación comprueba cada requisito contra sus criterios de aceptación y umbrales (pruebas unitarias, de integración, de carga, de seguridad y de restauración de copias). La validación confirma, en un entorno representativo, que el sistema resuelve las necesidades de negocio (`N-1` a `N-7`) y alcanza SUS ≥ 80.
+La verificación comprueba cada requisito contra sus criterios de aceptación y umbrales (pruebas unitarias, de integración, de carga, de seguridad y de restauración de copias). La validación confirma, en un entorno representativo, que el sistema resuelve las necesidades de negocio (`N-1` a `N-7`) y alcanza SUS ≥ 80. La cobertura de ejecución de pruebas con evidencia objetiva y la eficacia de remoción temprana de defectos se controlan como KPI del proceso de Testing ([[E2-03d-KPI-Testing]]).
 
 * **Detalle:** `[[07e-Proceso-Testing]]`.
 
