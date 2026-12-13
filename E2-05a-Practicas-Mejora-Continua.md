@@ -14,3 +14,5 @@ Las prácticas siguientes son hábitos pequeños y constantes que el equipo apli
 | **Gobierno de contratos de interfaz (congelamiento y control de cambios)** *(CMMI TS SP 2.3, diseño de interfaces; CM)* | **De gestión** | Los contratos de interfaz (`openapi-ocr-search.yaml`, esquema SQL, matriz RBAC) se versionan en `/docs/contracts/`, se congelan al cierre del diseño y cualquier cambio posterior exige una revisión corta entre el autor, el consumidor del contrato y el líder técnico. Se registra el cambio en el historial de commits con referencia al requisito afectado. | **Diseño y arquitectura** ([[07c-Proceso-Diseño-Arquitectura]]) | **KPI-1: Cobertura de contratos de interfaz** y **KPI-3: Índice de estabilidad de la línea base arquitectónica**, en [[E2-03b-KPI-Diseño-Arquitectura]] |
 
 > **Recuerde:** el PDCA (Paso 4) es la mejora formal y se activa cuando un indicador se desvía. Estas prácticas son hábitos que mejoran el proceso en pasos pequeños y constantes, y hacen más efectivos los ciclos formales.
+>
+> **Revisión cruzada:** los códigos CMMI de la columna "Práctica" deben contrastarse con la copia de CMMI-DEV v1.3 del equipo antes de la sustentación.
