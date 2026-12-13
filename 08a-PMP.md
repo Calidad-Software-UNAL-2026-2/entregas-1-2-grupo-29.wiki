@@ -210,7 +210,7 @@ La documentación narrativa vive en la wiki, los registros estructurados en issu
 
 ### 8.6 Aseguramiento de la calidad
 
-Ver la cláusula 6.5. La revisión cruzada entre integrantes antes de consolidar cada artefacto es la práctica de aseguramiento de calidad sobre los entregables de gestión.
+Ver la cláusula 6.5. La revisión cruzada entre integrantes antes de consolidar cada artefacto es la práctica de aseguramiento de calidad sobre los entregables de gestión; sobre el producto se aplican la revisión por pares con lista de chequeo y la integración continua con pruebas de contrato ([[E2-05a-Practicas-Mejora-Continua]]).
 
 ### 8.7 Medición
 
