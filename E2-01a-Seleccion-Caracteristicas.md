@@ -8,3 +8,11 @@
 | Seguridad | Sí | Motivada por #14 (`[RNF-01]` Seguridad en la autenticación de usuarios) y #15 (`[RNF-02]` Protección de permisos y roles), garantizando la *autenticidad* (credenciales/MFA) y la *confidencialidad* mediante control de acceso basado en roles (RBAC) sobre documentos institucionales sensibles. | #55 |
 | Mantenibilidad | Sí | Motivada por #30 (`[RNF-06]` Escalabilidad de la organización documental, en su dimensión de evolución de esquemas y categorías) y por la necesidad implícita (no declarada en ningún RNF) de desacoplar el adaptador del servicio OCR externo (*modularidad* y *modificabilidad*) para evitar dependencia rígida de proveedor. | #59 |
 | Portabilidad | No | El despliegue institucional de Paperless opera sobre una infraestructura web/SQL centralizada y estandarizada en la nube, sin requisitos de migración entre múltiples plataformas heterogéneas ni instalación en entornos locales diversos. | — |
+
+> **Necesidades implícitas a registrar** (cada una con su medida `[MED-XX]` y el label `origen:implicita`; no modifican la línea base de la Entrega 1):
+>
+> | Necesidad implícita del dominio | Característica / subcaracterística |
+> |---|---|
+> | Poder reemplazar el proveedor de OCR sin reescribir el sistema | Mantenibilidad › Modularidad / Modificabilidad (`#59`) |
+> | La traza de auditoría debe conservar valor probatorio (no se puede alterar ni borrar) | Seguridad › Integridad / No repudio (`#55`) |
+> | El usuario no técnico debe poder corregir un error de clasificación sin pedir soporte | Usabilidad › Protección contra errores de usuario (`#57`) |
