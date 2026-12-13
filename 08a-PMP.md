@@ -239,13 +239,13 @@ La verificación comprueba cada requisito contra sus criterios de aceptación y 
 
 | Cláusula de la norma | Estado | Brecha y justificación |
 |---|---|---|
-| **4.2 Plan de mejora de procesos** | Parcial | Se desarrolla en la Entrega 2 (KPI de proceso, ciclo PDCA y prácticas de mejora) y se incorporará en la versión 2.0 del PMP. |
-| **4.5 Plan de aceptación del producto** | Parcial | Hay criterios de aceptación por hito en el contrato, pero no un plan de pruebas de aceptación detallado con casos y responsables. |
+| **4.2 Plan de mejora de procesos** | Parcial | Desde la versión 2.0 hay KPI, un ciclo PDCA y prácticas definidos, pero el ciclo es simulado y los umbrales no se han validado con datos reales porque el sistema aún no está construido. Se ajustarán con las primeras mediciones del incremento 1. |
+| **4.5 Plan de aceptación del producto** | Parcial | Hay criterios de aceptación por hito en el contrato y medidas de calidad en uso para `H6`, pero no un plan de pruebas de aceptación detallado con casos y responsables. |
 | **5.1 Inicio del proyecto (plan de personal y capacitación)** | Parcial | Se definen roles pero no un calendario de disponibilidad por integrante ni un plan formal de capacitación del equipo o de los usuarios finales. |
 | **6.4 Control del presupuesto** | Parcial | Existe la línea base (BAC y curva S), pero sin ejecución no hay costo real, valor ganado ni índices CPI y SPI. |
 | **6.6 Gestión de subcontratistas** | No cubierto | No hay subcontratación. Los servicios externos (OCR y autenticación) se gestionan como dependencias y riesgo, sin acuerdos de nivel de servicio con terceros. |
 | **6.7 Cierre del proyecto** | Parcial | Se define el acta final y la garantía, pero no un plan de lecciones aprendidas ni de archivo del proyecto. |
 | **7 Entrega del producto** | Parcial | No hay plan de despliegue en infraestructura real, de migración de datos ni de transición operativa, porque el alcance excluye la operación posterior. |
 | **8.2 Gestión de decisiones** | Parcial | Las decisiones se registran en issues y wiki, pero sin un proceso formal de análisis de alternativas para todas ellas. |
-| **8.8 Revisiones y auditorías** | Parcial | Se hace revisión cruzada entre integrantes; no se planifican auditorías formales ni revisiones con el cliente. |
+| **8.8 Revisiones y auditorías** | Parcial | Se hace revisión cruzada entre integrantes y retrospectiva por incremento; no se planifican auditorías formales ni revisiones con el cliente. |
 | **9 Planes adicionales (continuidad ante desastres)** | Parcial | Hay respaldo y restauración lógica (`MOD-06`), pero no un plan organizacional de recuperación ante desastres físicos ni acuerdos de nivel de servicio con proveedores de nube. |
