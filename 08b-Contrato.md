@@ -15,7 +15,7 @@ Ambas partes convienen celebrar el presente **Contrato de Desarrollo de Software
 ---
 
 ### CLÁUSULA PRIMERA — OBJETO DEL CONTRATO
-**EL PROVEEDOR** se obliga para con **EL CLIENTE** a realizar el análisis, diseño arquitectónico, desarrollo, verificación, validación y entrega de la **Plataforma de Archivo Digital Paperless**, una aplicación web centralizada orientada a la digitalización, reconocimiento óptico de caracteres (OCR), clasificación por metadatos, búsqueda avanzada, auditoría de trazabilidad y respaldo periódico de documentos institucionales, de conformidad estricta con la Línea Base de Requisitos (`[[02e-Requisitos-Interfaz]]` y `[[04b-Declaracion-Alcance]]`) y el Plan de Gestión del Proyecto (`[[08b-Plan-Gestion-Proyecto-PMP]]`).
+**EL PROVEEDOR** se obliga para con **EL CLIENTE** a realizar el análisis, diseño arquitectónico, desarrollo, verificación, validación y entrega de la **Plataforma de Archivo Digital Paperless**, una aplicación web centralizada orientada a la digitalización, reconocimiento óptico de caracteres (OCR), clasificación por metadatos, búsqueda avanzada, auditoría de trazabilidad y respaldo periódico de documentos institucionales, de conformidad estricta con la Línea Base de Requisitos (los issues `[RF-XX]` y `[RNF-XX]` del repositorio, `[[02e-Requisitos-Interfaz]]` y `[[04b-Declaracion-Alcance]]`) y el Plan de Gestión del Proyecto (`[[08a-PMP]]`).
 
 ---
 
