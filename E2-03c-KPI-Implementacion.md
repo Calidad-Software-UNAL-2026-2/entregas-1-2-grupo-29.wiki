@@ -17,8 +17,8 @@
 | # | Pregunta | Origen (RNF, riesgo o actividad, con `#NN`) |
 |---|---|---|
 | P1 | ¿Cumplen las actividades de implementación de la ruta crítica (`#50`, `#51`, `#52`) con su duración planificada de 20 días hábiles por incremento y la secuencia de integración definida (`PI SP 1.1`) sin generar retrasos? | `#50` (`[ACT-04]`), `#51` (`[ACT-05]`), `#52` (`[ACT-06]`), `#5` (`[RSG-04]`) |
-| P2 | ¿Qué proporción de los Pull Requests de integración hacia `develop`/`main` superan las pruebas unitarias de desarrollador, revisión de pares y trazabilidad a requisitos (`6.4.5.3 c`) en el primer intento? | `#4` (`[RSG-03]`), `#6` (`[RSG-05]`), `#23`, `#30`, `#35` |
-| P3 | ¿Cuál es el porcentaje de esfuerzo invertido por los 3 integrantes en retrabajo (corrección de código rechazado o conflictos de integración) respecto al esfuerzo total codificado en cada incremento? | `#7` (`[RSG-06]`), `#14`, `#15`, `#41` |
+| P2 | ¿Qué proporción de los Pull Requests de integración hacia `develop`/`main` superan las pruebas unitarias de desarrollador, revisión de pares y trazabilidad a requisitos (`6.4.7.3 c`) en el primer intento? | `#4` (`[RSG-03]`), `#6` (`[RSG-05]`), `#23`, `#30`, `#35` |
+| P3 | ¿Cuál es el porcentaje de esfuerzo invertido por el equipo en retrabajo (corrección de código rechazado o conflictos de integración) respecto al esfuerzo total codificado en cada incremento? | `#7` (`[RSG-06]`), `#14`, `#15`, `#41` |
 
 ## 4. KPI
 
