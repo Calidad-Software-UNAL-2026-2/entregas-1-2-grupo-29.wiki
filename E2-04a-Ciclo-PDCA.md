@@ -52,7 +52,7 @@ Hipótesis: Si estandarizamos un contrato OpenAPI/JSON Schema compartido en el r
 | **A2:** Configurar un workflow en GitHub Actions (`ci-integration-check.yml`) que levante una instancia temporal de PostgreSQL, ejecute en orden las migraciones SQL y corra pruebas de contrato con un mock determinista del servicio OCR antes de habilitar el botón Merge. | Desarrollador Backend / DevOps | Día 12 del Incremento 2 (1 día hábil) |
 | **A3:** Agregar una plantilla obligatoria de Pull Request (`.github/PULL_REQUEST_TEMPLATE.md`) con checklist de verificación de contrato JSON, migraciones SQL y dataset estándar de prueba (incluyendo PDF multipágina y fallo simulado de OCR). | Líder de Calidad | Día 12 del Incremento 2 (0,5 días hábiles) |
 | **A4:** Realizar una sesión síncrona de 30 minutos de alineación técnica entre los responsables de `[MOD-03]` y `[MOD-04]` para ajustar las ramas abiertas al contrato congelado y ejecutar el piloto de integración. | Equipo de Desarrollo (`[MOD-03]` y `[MOD-04]`) | Día 13 del Incremento 2 (1 día hábil) |
-- **Valor del KPI que se espera alcanzar:>= 90% de Pull Requests aprobados en el primer intento (recuperando la meta establecida en [[E2-03d-KPI-Implementacion-Integracion]]).
+- **Valor del KPI que se espera alcanzar:>= 90% de Pull Requests aprobados en el primer intento (recuperando la meta establecida en [[E2-03c-KPI-Implementacion]]).
 
 ## 2. Hacer
 
