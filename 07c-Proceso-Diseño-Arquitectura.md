@@ -2,7 +2,7 @@
 
 ## 1. Identificación del proceso
 
-- **Nombre del proceso:** Diseño y arquitectura del sistema (correspondiente a los procesos *6.4.3 Architecture Definition* y *6.4.4 Design Definition* de ISO/IEC/IEEE 12207:2017, y *Technical Solution (TS)* de CMMI).
+- **Nombre del proceso:** Diseño y arquitectura del sistema (correspondiente a los procesos *6.4.4 Architecture Definition* y *6.4.5 Design Definition* de ISO/IEC/IEEE 12207:2017, y *Technical Solution (TS)* de CMMI).
 - **Relacionado con (de la tabla de selección de 07a):** Calidad (`RNF-01`, `RNF-02`, `RNF-06`, `RNF-07`, `RNF-08`, `RNF-09`) / Riesgos (`RSG-01`, `RSG-02`, `RSG-03`, `RSG-05`) / Ruta crítica (`[ACT-03]`).
 - **Justificación de la selección:** Es el habilitador técnico central de Paperless. Una decisión arquitectónica deficiente en el esquema SQL, el control de permisos, la integración con el motor OCR o la estrategia de copias de seguridad genera defectos estructurales que comprometen la disponibilidad (99,9%), el rendimiento (< 2 s) y la integridad documental, además de provocar retrabajo severo en los tres incrementos posteriores de la ruta crítica.
 
