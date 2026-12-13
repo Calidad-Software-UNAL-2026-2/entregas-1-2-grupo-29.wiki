@@ -46,7 +46,7 @@ El plazo total de ejecución del contrato será de **seis (6) meses calendario (
 ---
 
 ### CLÁUSULA CUARTA — VALOR DEL CONTRATO Y FORMA DE PAGO
-1. **Valor total:** El valor total del presente contrato asciende a la suma de **DIECISÉIS MILLONES SEISCIENTOS CINCUENTA MIL CUATROCIENTOS OCHENTA PESOS M/CTE ($16.650.480 COP)**, discriminados así:
+1. **Valor total:** El precio fijo del contrato es el Presupuesto Base (BAC) de **QUINCE MILLONES OCHOCIENTOS CINCUENTA Y SIETE MIL SEISCIENTOS PESOS M/CTE ($15.857.600 COP)**. A este precio se suma una reserva de gestión que solo se desembolsa mediante orden de cambio aprobada, por lo que el valor máximo del contrato asciende a **DIECISÉIS MILLONES SEISCIENTOS CINCUENTA MIL CUATROCIENTOS OCHENTA PESOS M/CTE ($16.650.480 COP)**, discriminados así:
    * Costo base de ingeniería y desarrollo (`576,64 horas` FPA a `$25.000 COP/hora`): **$14.416.000 COP**.
    * Reserva de contingencia (10%): **$1.441.600 COP** (conformando un Presupuesto Base BAC de **$15.857.600 COP**).
    * Reserva de gestión para cambios mayores aprobados (5%): **$792.880 COP** (ejecutable únicamente previa orden de cambio escrita y aprobada por **EL CLIENTE**).
