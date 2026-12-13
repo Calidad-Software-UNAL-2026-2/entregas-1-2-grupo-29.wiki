@@ -2,7 +2,7 @@
 
 ## 1. Identificación del proceso
 
-- **Nombre del proceso:** Implementación del software (correspondiente al proceso *6.4.5 Implementation* de ISO/IEC/IEEE 12207:2017 y *Product Integration (PI)* / *Technical Solution (TS) SG 3* de CMMI).
+- **Nombre del proceso:** Implementación del software (correspondiente al proceso *6.4.7 Implementation* de ISO/IEC/IEEE 12207:2017 y *Product Integration (PI)* / *Technical Solution (TS) SG 3* de CMMI).
 - **Relacionado con (de la tabla de selección de 07a):** Calidad (`RNF-01` a `RNF-09`) / Riesgos (`RSG-01`, `RSG-02`, `RSG-03`, `RSG-05`, `RSG-06`) / Ruta crítica (`[ACT-04]`, `[ACT-05]`, `[ACT-06]`).
 - **Justificación de la selección:** Concentra el 50% de la duración de la ruta crítica (60 de los 120 días hábiles) y el mayor volumen de esfuerzo estimado (576,64 horas FPA). Errores de codificación en la validación de archivos, manejo de respuestas del OCR, cifrado o restauración de respaldos impactan simultáneamente la seguridad, los tiempos de respuesta y el cumplimiento de las fechas de entrega de cada incremento.
 
