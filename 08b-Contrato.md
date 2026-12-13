@@ -49,8 +49,8 @@ El plazo total de ejecución del contrato será de **seis (6) meses calendario (
 1. **Valor total:** El precio fijo del contrato es el Presupuesto Base (BAC) de **QUINCE MILLONES OCHOCIENTOS CINCUENTA Y SIETE MIL SEISCIENTOS PESOS M/CTE ($15.857.600 COP)**. A este precio se suma una reserva de gestión que solo se desembolsa mediante orden de cambio aprobada, por lo que el valor máximo del contrato asciende a **DIECISÉIS MILLONES SEISCIENTOS CINCUENTA MIL CUATROCIENTOS OCHENTA PESOS M/CTE ($16.650.480 COP)**, discriminados así:
    * Costo base de ingeniería y desarrollo (`576,64 horas` FPA a `$25.000 COP/hora`): **$14.416.000 COP**.
    * Reserva de contingencia (10%): **$1.441.600 COP** (conformando un Presupuesto Base BAC de **$15.857.600 COP**).
-   * Reserva de gestión para cambios mayores aprobados (5%): **$792.880 COP** (ejecutable únicamente previa orden de cambio escrita y aprobada por **EL CLIENTE**).
-2. **Forma de pago condicionada a hitos:** El pago del Presupuesto Base (**$15.857.600 COP**) se efectuará contra la aprobación formal de cada hito en GitHub Projects, siguiendo la distribución de la Curva S:
+   * Reserva de gestión para cambios mayores aprobados (5% sobre el BAC): **$792.880 COP** (ejecutable únicamente previa orden de cambio escrita y aprobada por **EL CLIENTE**; no se paga si no se usa).
+2. **Forma de pago condicionada a hitos (sobre el precio fijo):** El pago del Presupuesto Base (**$15.857.600 COP**) se efectuará contra la aprobación formal de cada hito en GitHub Projects, siguiendo la distribución de la Curva S:
 * **Primer desembolso (5% — $792.880 COP):** A la firma del contrato y aprobación del Hito `H1`.
 * **Segundo desembolso (10% — $1.585.760 COP):** A la aprobación del diseño arquitectónico en el Hito `H2`.
 * **Tercer desembolso (25% — $3.964.400 COP):** A la entrega y aceptación del Incremento 1 (`H3`).
