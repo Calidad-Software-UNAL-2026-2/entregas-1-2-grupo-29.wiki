@@ -218,7 +218,7 @@ El avance físico y técnico se mide con las vistas del Project (*Roadmap*, *Reg
 
 ### 8.8 Revisiones y auditorías
 
-Cada artefacto lo revisa un integrante distinto de quien lo elaboró, y la evidencia queda como comentarios en issues o commits de verificación en la wiki. No se planificaron auditorías formales externas (ver brechas).
+Cada artefacto lo revisa un integrante distinto de quien lo elaboró, y la evidencia queda como comentarios en issues o commits de verificación en la wiki. Al cierre de cada incremento (`H3`, `H4` y `H5`) se hace una retrospectiva de 45 minutos sobre los KPI del incremento, y sus acuerdos quedan registrados en el hito. No se planificaron auditorías formales externas (ver brechas).
 
 ### 8.9 Verificación y validación
 
