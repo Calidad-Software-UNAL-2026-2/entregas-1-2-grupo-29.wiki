@@ -4,7 +4,7 @@
 
 - **Proceso crítico elegido y por qué:** **Implementación del software** (`[[E2-03c-KPI-Implementacion]]`, caracterización en [[07d-Proceso-Implementacion]]). Se selecciona este proceso porque soporta directamente las actividades de holgura cero de la ruta crítica (`#50`, `#51` y `#52`, que concentran el 50% de la duración de la ruta crítica: 60 de 120 días hábiles), donde cualquier rechazo de integración o retrabajo amenaza de inmediato el cumplimiento de los hitos contractuales de Paperless.
 - **Momento del cronograma en que ocurre:** Mitad del Incremento 2 — Actividad `#51` (`[ACT-05]` Desarrollo Incremento 2: Integración OCR, clasificación y búsqueda, vinculada al hito `H4`), día hábil 10 de 20 del incremento.
-- **KPI que cruzó su umbral de alerta:** **KPI-2: Tasa de éxito de integración en primer intento** (definido en `[[E2-03d-KPI-Implementacion-Integracion]]`).
+- **KPI que cruzó su umbral de alerta:** **KPI-2: Tasa de éxito de integración en primer intento** (definido en `[[E2-03c-KPI-Implementacion]]`).
 - **Qué pasó:** Durante la segunda semana de `#51` (`[ACT-05]`), al intentar ensamblar las ramas de desarrollo del módulo de extracción de texto OCR (`[MOD-03]`) y el motor de búsqueda indexada (`[MOD-04]`) hacia la rama `develop`, 5 de los 8 Pull Requests abiertos fallaron en la verificación de integración (errores de esquema JSON en las respuestas asíncronas del OCR, conflictos en las migraciones SQL de índices de texto completo y tiempos de espera no controlados en las pruebas de acoplamiento).
 - **Valor observado del KPI (línea base del ciclo):** `37,5%` (solo `3` de `8` Pull Requests superaron la integración en el primer intento).
 - **Umbral de alerta del KPI:** `< 75%` (Meta: `>= 90%`).
