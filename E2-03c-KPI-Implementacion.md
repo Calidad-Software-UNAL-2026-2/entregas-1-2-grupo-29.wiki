@@ -2,7 +2,7 @@
 
 ## 1. Identificación del proceso
 
-- **Proceso:** Implementación del software (correspondiente al proceso *6.4.5 Implementation* de ISO/IEC/IEEE 12207:2017 y *Product Integration (PI)* / *Technical Solution (TS) SG 3* de CMMI).
+- **Proceso:** Implementación del software (correspondiente al proceso *6.4.7 Implementation* de ISO/IEC/IEEE 12207:2017 y *Product Integration (PI)* / *Technical Solution (TS) SG 3* de CMMI).
 - **Caracterización en la Entrega 1:** [[07d-Proceso-Implementacion]]
 - **Por qué fue crítico:** **Calidad, Riesgos y Ruta crítica** — Concentra el 50% de la duración de la ruta crítica (`60 de los 120 días hábiles` en `#50` `[ACT-04]`, `#51` `[ACT-05]` y `#52` `[ACT-06]`) y el mayor volumen de esfuerzo estimado (`576,64 horas FPA`), impactando directamente la seguridad, los tiempos de respuesta (`RNF-01` a `RNF-09`), los riesgos (`RSG-01`, `RSG-02`, `RSG-03`, `RSG-05`, `RSG-06`) y las fechas de entrega de cada incremento, tal como quedó registrado en [[07a-Aplicacion-Normativa]].
 
