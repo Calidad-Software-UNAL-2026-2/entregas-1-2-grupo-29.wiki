@@ -94,6 +94,11 @@ Toda solicitud de modificación al alcance, requisitos funcionales (`RF-01` a `R
 1. **Solución directa:** Cualquier diferencia técnica o contractual derivada de la interpretación o ejecución de este contrato será resuelta en primera instancia mediante arreglo directo entre el Líder de Proyecto y el Gerente de TI de **EL CLIENTE** dentro de los **diez (10) días hábiles** siguientes a su notificación. De no lograrse acuerdo, se acudirá a conciliación ante un centro autorizado en Medellín, Antioquia.
 2. **Causales de terminación:** El contrato podrá darse por terminado por mutuo acuerdo, por incumplimiento grave de las obligaciones de seguridad o confidencialidad, cuando las penalizaciones por mora superen el tope máximo del **10%** establecido en la Cláusula Sexta, o por mora de **EL CLIENTE** superior a sesenta (60) días en el pago de un desembolso. En caso de terminación anticipada se pagarán los hitos aceptados y las horas efectivamente trabajadas en el hito en curso.
 
+---
+
+### CLÁUSULA DÉCIMA — OBLIGACIONES DE EL CLIENTE
+Para que **EL PROVEEDOR** pueda cumplir los plazos, **EL CLIENTE** se obliga a: (a) designar un representante con autoridad para aprobar requisitos y entregables; (b) entregar, a más tardar en el Hito `H1`, un conjunto representativo de documentos de prueba (sin datos reales sensibles) y el acceso al entorno donde correrá el servicio de autenticación institucional; (c) responder las consultas de **EL PROVEEDOR** y revisar cada entregable dentro de los **cinco (5) días hábiles** siguientes a su recepción; y (d) pagar cada desembolso dentro de los **diez (10) días hábiles** siguientes a la aprobación del hito. Cuando un incumplimiento de **EL CLIENTE** retrase una actividad de la ruta crítica, el plazo del hito afectado se amplía por los mismos días de retraso y no se aplica la multa de la Cláusula Sexta.
+
 
 ---
 
