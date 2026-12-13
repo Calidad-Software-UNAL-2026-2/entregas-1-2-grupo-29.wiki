@@ -69,7 +69,7 @@ Para aplicar el principio de Pareto de forma verificable, se contó cuántos ví
 
 ## 2. Selección consolidada (mínimo 3, principio de Pareto)
 
-Aplicando el principio de Pareto, se seleccionan **tres (3) procesos clave críticos** que concentran el mayor impacto transversal sobre el cumplimiento de los atributos de calidad (rendimiento, disponibilidad, seguridad e integridad), la mitigación de los riesgos de severidad alta y la estabilidad de la ruta crítica de 120 días hábiles:
+Aplicando el principio de Pareto (ver análisis cuantitativo en 1.4), se seleccionan **tres (3) procesos clave críticos** que concentran el mayor impacto transversal sobre el cumplimiento de los atributos de calidad (rendimiento, disponibilidad, seguridad e integridad), la mitigación de los riesgos de severidad alta y la estabilidad de la ruta crítica de 120 días hábiles:
 
 | Proceso | Relacionado con (calidad / riesgos / ruta crítica) | Justificación de la selección |
 |---|---|---|
