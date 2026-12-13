@@ -139,6 +139,11 @@ Para evitar controversias, las partes acuerdan las siguientes consecuencias:
 ### CLÁUSULA DÉCIMA CUARTA — SEGURIDAD DE LA INFORMACIÓN E INCIDENTES
 **EL PROVEEDOR** aplicará cifrado, control de acceso por roles y autenticación multifactor, y notificará a **EL CLIENTE** cualquier incidente que comprometa datos personales o documentos dentro de las **setenta y dos (72) horas** siguientes a conocerlo, con la descripción del alcance, las medidas tomadas y las acciones recomendadas. Durante el desarrollo solo se usarán datos de prueba, nunca documentos reales del cliente, salvo autorización escrita.
 
+---
+
+### CLÁUSULA DÉCIMA QUINTA — FUERZA MAYOR Y LIMITACIÓN DE RESPONSABILIDAD
+1. Ninguna parte responde por incumplimientos causados por fuerza mayor o caso fortuito debidamente acreditados; los plazos se suspenden mientras dure el evento y se reanudan al cesar.
+2. Salvo dolo o culpa grave, la responsabilidad total de **EL PROVEEDOR** frente a **EL CLIENTE** se limita al valor efectivamente pagado bajo este contrato.
 
 ---
 
