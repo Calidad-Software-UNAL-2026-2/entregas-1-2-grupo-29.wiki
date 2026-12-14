@@ -16,7 +16,7 @@ Registren aquí el reparto antes de empezar.
 | | Paso 6 — estimación, cronograma y presupuesto |
 | | Paso 7 — proceso 1: |
 | | Paso 7 — proceso 2: |
-| JaimeSN19| Paso 7 — proceso 3: |
+| | Paso 7 — proceso 3: |
 
 ## Estado de la entrega
 
